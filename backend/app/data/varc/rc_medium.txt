@@ -1,0 +1,440 @@
+@passage rc-free-returns | economics | medium | The Hidden Bill for Free Returns
+Online clothing shops discovered early that customers hesitate to buy what they cannot touch. Free returns removed the hesitation. A shopper unsure of her size could order three, keep one and send two back without spending a rupee more. Sales rose, and what had begun as a generous exception soon became an expectation that no large retailer dared to disappoint.
+
+The arrangement was never free, of course; its cost had simply been moved out of sight. Each returned shirt must be collected, inspected, cleaned, repacked and entered again in the stock list. For cheap garments this handling can exceed the value of the item, and some firms quietly sell returned goods in bulk or destroy them. The expense is folded into prices, so that the customer who chooses carefully and keeps what she buys pays part of the bill for the one who orders with abandon.
+
+Several retailers have lately introduced a small return fee, and the reaction has been instructive. Total sales dipped less than was feared, while returns fell sharply. One might conclude that the fee merely frightened people away from sending back unsuitable clothes. Yet complaints about poor fit did not increase. It appears that the charge did its work earlier, at the moment of ordering, when shoppers paused to read the size chart they had previously ignored.
+
+This suggests that the old policy did more than respond to uncertainty; it encouraged a certain carelessness, because nobody bore the consequences of a hasty order. Retailers who restore a modest price to returns are not necessarily being mean. They may be giving information back to the buyer, who can hardly take a cost into account when it has been hidden from her in the name of convenience.
+? MAINIDEA
+Which of the following best captures the central argument of the passage?
+= By hiding the cost of returns, free-return policies encouraged careless ordering that a small fee can correct.
+- By charging for returns, retailers have found a way of raising their profits without losing any customers. ~ Sales did dip, and profit is not the author's concern.
+- Free returns were a mistake from the beginning, since they never led customers to buy any more clothing online. ~ The passage says that sales rose.
+- Customers who return clothes should be made to pay the full cost of collecting and repacking each item. ~ The author defends a modest fee, not recovery of the full cost.
+> nobody bore the consequences of a hasty order
+! The passage traces a line from the hidden cost to careless ordering, and from the fee to more thoughtful ordering. The conclusion is that a modest price gives information back to the buyer.
+? DETAIL
+According to the passage, who ends up bearing part of the cost of frequent returns under a free-return policy?
+= Shoppers who select with care and seldom send anything back
+- Shoppers who order several sizes at once and keep only one of them ~ They cause the cost, which is then shared with others.
+- Firms that buy returned goods in bulk from the retailers ~ They are mentioned as buyers, not as bearers of the cost.
+- Delivery companies that have to collect the parcels again ~ Collection is one of the costs; the passage does not say that the carriers bear it.
+> the customer who chooses carefully and keeps what she buys pays part of the bill
+! Since the expense is folded into prices, careful customers pay some of the bill created by careless ones.
+? INFER
+Why does the author mention that complaints about poor fit did not increase after the fee was introduced?
+= To show that returns fell because people ordered more carefully, not because they kept clothes that did not fit
+- To show that customers had never really been worried about the fit of clothes bought online ~ The first paragraph says that uncertainty about size was real.
+- To show that retailers had improved the quality and the fit of their garments at the same time as they introduced a fee ~ No change in quality is mentioned.
+- To show that most customers had stopped buying from the retailers that introduced a fee ~ Sales dipped less than was feared.
+> It appears that the charge did its work earlier, at the moment of ordering
+! If people were simply stuck with bad purchases, complaints about fit would have risen. That they did not rise rules out this explanation and points to better choices when ordering.
+? TONE
+The author's attitude towards retailers that introduce a small return fee can best be described as
+= cautiously approving.
+- openly hostile. ~ The author says that they are "not necessarily being mean".
+- entirely neutral. ~ The author offers a defence of the fee.
+- almost wildly enthusiastic. ~ "Not necessarily" and "may be" show restraint.
+> Retailers who restore a modest price to returns are not necessarily being mean.
+! The author defends the fee, but with qualifying words such as "not necessarily" and "may". That is approval expressed with caution.
+? ARGUE
+Which of the following, if true, would most seriously weaken the author's explanation for the fall in returns?
+= In the month when the fee began, the retailers also stopped selling the styles that had been returned most often.
+- In the month when the fee began, many shoppers said in a survey that they strongly disliked the idea of paying for returns. ~ Disliking the fee is consistent with ordering more carefully because of it.
+- Some shoppers had been in the habit of reading the size chart long before any fee was introduced. ~ The author's point concerns those who had ignored it.
+- The fee was slightly higher for heavy items such as coats and shoes than it was for shirts. ~ A variation in the fee leaves the explanation untouched.
+> returns fell sharply
+! The author credits the fee with changing how people order. If the most-returned styles vanished at the same time, returns would have fallen without any change in behaviour.
+
+@passage rc-forgiveness | philosophy | medium | What Forgiveness Is Not
+To forgive is commonly confused with several easier things. One is excusing. If I learn that you missed our meeting because your train had stopped, I do not forgive you; I discover that there was nothing to forgive. Another is forgetting, which happens to us without our doing anything at all. A third is the prudent decision to let a matter drop because a quarrel would cost more than it is worth. In none of these cases have I had to look at a real wrong, hold its author responsible for it, and still give up my resentment.
+
+Once these are set aside, forgiveness begins to look almost paradoxical. If the wrong was serious and the wrongdoer was to blame, then my anger is justified, and it is odd to praise someone for abandoning an attitude that is justified. If, on the other hand, the anger was not justified, there was nothing to forgive in the first place. It seems that forgiveness is either unreasonable or unnecessary.
+
+The puzzle loosens when we notice that a justified attitude need not be a compulsory one. I may be entitled to a repayment and still cancel the debt, and in doing so I do not claim that nothing was owed. In the same way, the person who forgives does not withdraw the judgment that she was wronged. She declines to let that judgment settle the whole of her relation to the one who wronged her.
+
+This also explains why we bristle when forgiveness is demanded. A debt that can be claimed as cancelled by the debtor was never the creditor's to cancel. Apology and repair may give good reasons to forgive, but they do not purchase it. What is offered under pressure may restore peace at the dinner table; it is not the thing that we admire.
+? MAINIDEA
+The primary purpose of the passage is to
+= explain how forgiving a genuine wrong can be reasonable without being something that is owed.
+- persuade readers that serious wrongs ought always to be forgiven for the sake of lasting peace. ~ The author never says that forgiving is required; peace under pressure is "not the thing that we admire".
+- show that forgiveness is an illusion, because every case turns out to be a form of excusing. ~ The author distinguishes forgiveness from excusing.
+- compare the ways in which debts and quarrels are settled within families and between friends. ~ The debt is an analogy, not the subject.
+> a justified attitude need not be a compulsory one
+! The author clears away what forgiveness is not, raises a paradox, dissolves it with the idea of the cancelled debt and concludes that forgiveness cannot be demanded.
+? DETAIL
+In the example of the missed meeting, the speaker does not forgive because
+= the other person turned out not to be at fault.
+- the meeting was not important enough to quarrel over. ~ Letting a matter drop is a different case.
+- the speaker soon forgot that it had been missed. ~ Forgetting is treated separately.
+- the other person had not offered an apology. ~ An apology is not mentioned in this example.
+> I discover that there was nothing to forgive
+! The stopped train explains the absence completely. There was no wrong for which the other person was to blame, and so nothing to forgive.
+? INFER
+With which of the following statements would the author most probably agree?
+= A person who refuses to forgive a serious wrong has not necessarily done anything unreasonable.
+- A person who has received a sincere apology no longer has any right to feel resentment. ~ Apology gives reasons but does "not purchase" forgiveness.
+- A person who forgives must come to believe that the original wrong was not very serious. ~ The one who forgives "does not withdraw the judgment that she was wronged".
+- A person who drops a quarrel in order to save trouble for everyone shows forgiveness in its purest form. ~ That is listed among the things confused with forgiveness.
+> my anger is justified
+! The author holds that resentment of a real wrong is justified and that giving it up is not compulsory. It follows that keeping it is not, in itself, unreasonable.
+? TONE
+The passage as a whole is best described as
+= analytical, drawing distinctions in order to dissolve a difficulty.
+- confessional, using private memories in order to win the reader's sympathy. ~ The "I" is a device for examples, not autobiography.
+- satirical, exposing the hypocrisy of those who claim to forgive. ~ Nobody is ridiculed.
+- mournful, regretting that true forgiveness has become so rare. ~ No such regret is expressed.
+> The puzzle loosens when we notice
+! The author separates similar ideas, states a paradox and resolves it by a further distinction. That is analysis.
+? ARGUE
+The author's comparison between forgiving a wrong and cancelling a debt would be most weakened if it could be shown that
+= resentment, unlike a debt, is something that people are obliged to give up once it has served its purpose.
+- creditors, unlike people who forgive, usually keep a careful written record of everything that is still owed to them. ~ Record-keeping has no bearing on the freedom to cancel.
+- many people cancel small debts more readily than they forgive small insults. ~ How often each occurs does not affect whether both are optional.
+- some debts are cancelled because the creditor expects to receive a favour in return. ~ Motives differ in both cases; the point is that cancelling is not required.
+> I may be entitled to a repayment and still cancel the debt
+! The analogy works because both are things a person may keep or give up freely. If giving up resentment were an obligation, the likeness on which the solution rests would fail.
+
+@passage rc-choice-regret | psychology | medium | Doors Left Open
+People like to keep their options open, and will pay for the privilege. Shoppers choose the store that allows exchanges; students postpone declaring a subject until the last permitted week. The preference seems beyond criticism, for a decision that can be reversed contains everything that a final one does, together with a chance to repair mistakes.
+
+Experiments suggest that the bargain is less good than it looks. In one well-known study, students on a photography course were allowed to keep one of their two best prints. Some were told that the choice was final, others that they could swap the prints within a few days. When they were questioned later, those who could not change their minds liked their picture more than those who could. Few had taken advantage of the chance to swap; it had affected them all the same. Most tellingly, when a new group was asked which arrangement it would prefer, a majority chose the one that would leave it less satisfied.
+
+The likely explanation lies in what the mind does after a choice is closed. Faced with something that cannot be altered, we set to work on it: we notice its merits, play down its defects and grow used to it. While a decision remains open, this quiet labour is suspended. The rejected alternative stays in view, and each flaw in what we have chosen reads as an argument for going back.
+
+It would be rash to conclude that all commitments should be irrevocable. Some errors are grave, and no amount of mental adjustment makes a cruel employer kind. But for the many choices that differ little in their consequences, such as a jacket, a holiday or a print for the wall, we might do well to treat reversibility as what it is: a kind of insurance, whose premium is paid in contentment.
+? MAINIDEA
+Which of the following most accurately states the main idea of the passage?
+= The freedom to reverse a choice can reduce our satisfaction with it, though we seldom foresee this.
+- The freedom to reverse a choice is worthless, since hardly anyone ever takes advantage of it. ~ The passage grants that reversibility matters when errors are grave.
+- People should make important decisions quickly in order to avoid the pain of comparing alternatives. ~ Speed is not discussed, and the advice concerns minor choices.
+- People who study photography are less able than others to judge what will make them happy. ~ The students stand for people in general.
+> a majority chose the one that would leave it less satisfied
+! The passage reports that open choices satisfy people less, that people nevertheless prefer them, and why. The final advice depends on this finding.
+? DETAIL
+According to the passage, while a decision can still be changed, people tend to
+= go on comparing what they chose with what they turned down.
+- forget what the rejected alternative had to offer them. ~ The rejected alternative "stays in view".
+- become more skilled at noticing the merits of their choice. ~ That happens when the choice is closed.
+- ask other people to make the final decision for them. ~ This does not appear in the passage.
+> The rejected alternative stays in view
+! In an open choice the alternative remains present, and flaws in the chosen item count as reasons for going back. This is a continuing comparison.
+? INFER
+The fact that few students actually swapped their prints suggests that
+= the mere possibility of changing one's mind was enough to lower satisfaction.
+- most of the students had not understood that they were allowed to swap. ~ The passage says that they had been told.
+- the two prints were so different that nobody was in doubt about the choice. ~ Lower satisfaction points to doubt, not to certainty.
+- the students were more satisfied with their prints than they admitted. ~ Nothing suggests that their answers were untrue.
+> it had affected them all the same
+! The difference between the groups cannot be the result of swapping, since hardly anyone swapped. The open possibility itself must have made the difference.
+? TONE
+In calling reversibility "a kind of insurance, whose premium is paid in contentment", the author is
+= pointing out that its benefit comes at a cost which people tend to overlook.
+- recommending that shops should charge customers for the right to exchange goods. ~ The premium is a loss of contentment, not money.
+- suggesting that people who buy insurance are less contented than those who do not. ~ Insurance is a metaphor here.
+- making fun of readers who are too timid to accept the results of their choices. ~ The author describes a common tendency without mockery.
+> we might do well to treat reversibility as what it is
+! Insurance protects us but must be paid for. The author means that the safety of an open choice is paid for by being less content with it.
+? ARGUE
+Which of the following, if true, would most strengthen the explanation offered in the third paragraph?
+= People told that their choice was final could later list more good points of the item than people who could still exchange it.
+- People told that their choice was final took just as long to reach a decision as people who knew that they could exchange the item. ~ The explanation concerns what happens after the choice, not the time taken to choose.
+- People who could exchange an item usually returned to the shop within the first two days if they returned at all. ~ When people go back does not show why they are less satisfied.
+- People who disliked both items were equally unhappy whether or not they were allowed to exchange the one they took. ~ This limits the effect; it does not support the proposed mechanism.
+> we notice its merits, play down its defects and grow used to it
+! The explanation says that a closed choice sets the mind to work on finding merits. If people with final choices do find more merits, that is just what the explanation predicts.
+
+@passage rc-credential-ladder | sociology | medium | The Rising Price of the Same Job
+Fifty years ago a school certificate was enough to become a clerk in a bank. Today a degree is expected, and in some cities a second degree is an advantage. It is tempting to assume that the work has grown harder. In parts it has; but anyone who has watched a graduate count notes or staple forms will suspect that something else is also going on.
+
+Sociologists distinguish two services that education may perform for an employer. It may teach what the job requires, or it may simply sort the applicants, separating those who had the money, patience and talent to complete a course from those who had not. The second service depends on scarcity. When few people hold a degree, holding one marks a candidate out. When many hold one, employers in search of the same mark must ask for something higher, and applicants must supply it merely to stand where their parents stood.
+
+The result resembles a crowd at a cricket match. One spectator stands up to see better, and those behind must stand too. Before long everybody is standing, nobody sees more than before, and all have tired legs. Each person has acted sensibly; it is only the sum of these sensible acts that is foolish.
+
+It does not follow that the extra years are wasted. Study may enlarge a life in ways that no employer measures. But this is an argument for education, not for making it a toll gate on the way to work that does not need it. Those least able to pay the toll are kept out of jobs they could have done well, and the exclusion carries an air of fairness, because everyone was, after all, free to obtain the certificate.
+? MAINIDEA
+The main argument of the passage is that
+= demands for higher qualifications often reflect a contest for position more than the needs of the job.
+- higher qualifications are needed because work in banks and offices has become much more complicated. ~ The author accepts this only "in parts".
+- universities have lowered their standards so far that a degree no longer proves that a person has any ability. ~ Standards are not mentioned; the point concerns scarcity.
+- young people should enter work directly after school in place of spending years on further study. ~ The author defends study for its own sake.
+> applicants must supply it merely to stand where their parents stood
+! The passage explains how rising requirements come from sorting applicants, compares this with a standing crowd and shows who loses by it.
+? DETAIL
+The author says that the sorting service of education depends on
+= the qualification being held by relatively few people.
+- the course having taught skills that are used in the job. ~ This is the other service, that of teaching.
+- the employer having the same qualification as the applicant. ~ This is not mentioned.
+- the applicants having paid the same amount for their courses. ~ Equal cost plays no part in sorting.
+> The second service depends on scarcity.
+! A degree marks a candidate out only while few people have one. Once many have it, employers look for a higher mark.
+? INFER
+The comparison with the crowd at a cricket match implies that
+= no single applicant can solve the problem by choosing to study less.
+- applicants who study longest will in the end get the best view of all. ~ In the comparison nobody sees more than before.
+- employers would gain if they allowed applicants to compete more freely. ~ The comparison shows the harm done by competition.
+- most applicants are behaving in a selfish and thoughtless manner. ~ "Each person has acted sensibly."
+> it is only the sum of these sensible acts that is foolish
+! A spectator who sits down while others stand sees nothing. In the same way, one applicant who opts out only falls behind; the difficulty lies in the whole pattern.
+? TONE
+The author's reference to "an air of fairness" suggests that he or she regards the exclusion of poorer applicants as
+= unjust, although it can be made to look acceptable.
+- regrettable, but the price of an honest system. ~ An "air" of fairness implies that it is not truly fair.
+- harmless, since the certificate was open to everyone. ~ This is the excuse that the author is criticising.
+- accidental, and therefore of no great importance. ~ The author ends the passage with it because it matters.
+> Those least able to pay the toll are kept out of jobs they could have done well
+! An "air of fairness" is only an appearance. The author has just said that capable people are kept out because they cannot pay.
+? ARGUE
+Which of the following findings would most weaken the author's explanation of the rising demand for degrees?
+= Clerks with degrees make far fewer costly mistakes at the same tasks than equally experienced clerks without them.
+- Clerks with degrees change jobs somewhat more often in their first few years than equally experienced clerks without them. ~ This gives employers no reason to prefer graduates and so does not challenge the explanation.
+- Banks receive many more applications for each clerk's post than they did fifty years ago. ~ This fits the idea that degrees are used to sort a crowd of applicants.
+- Many people who have degrees say that they enjoyed their years at university. ~ Enjoyment has no bearing on why employers ask for degrees.
+> anyone who has watched a graduate count notes or staple forms will suspect that something else is also going on
+! The author believes that the work itself does not require a degree. If graduates really do the same work much better, employers have a practical reason for the demand.
+
+@passage rc-placebo-honest | science | medium | The Honest Sugar Pill
+For most of its history the placebo has been treated as a trick. A sugar pill was given to a patient who believed it to be medicine, and any improvement was put down to the belief. On this view the effect has an awkward condition attached: it works only as long as the doctor is prepared to lie.
+
+A number of recent trials have put that condition to the test. Patients suffering from long-term back pain or irritable bowels were handed tablets and told plainly that they contained no active drug. They were also told that such tablets had helped others and that the body may respond to the routine of treatment. On average they reported more relief than patients who received no tablets at all. If deception were the whole secret, nothing should have happened.
+
+Enthusiasts have hurried to announce that the mind can heal the body. The data support something narrower. The improvements were in symptoms that patients report, such as pain, tiredness and nausea; there is no good evidence that placebos shrink tumours or mend bones. Nor can the comparison be entirely clean. A patient who is given nothing knows that she has been given nothing, and her disappointment may push her score down as surely as the tablet pushes another's up.
+
+Still, even the narrower claim is worth having. Much of what sends people to a doctor is precisely the kind of suffering that is felt and not photographed. If a part of the relief comes from being attended to in a serious and orderly way, then the ten-minute appointment, the unexplained prescription and the averted eye are not merely discourteous. They may be throwing away a portion of the treatment.
+? MAINIDEA
+Which of the following best summarises the passage?
+= Placebos may relieve felt symptoms even without deception, which says something about how care is given.
+- Placebos can cure even serious diseases, provided that doctors are honest about what the tablets contain. ~ The author says there is no good evidence for tumours or bones.
+- Trials of placebos have failed, because patients cannot be prevented from knowing what they receive. ~ The limitation is noted, but the trials are not dismissed.
+- Doctors ought to replace expensive medicines with tablets that contain no active drug at all. ~ No such recommendation is made.
+> even the narrower claim is worth having
+! The passage reports the honest-placebo trials, limits what they show and draws a lesson about attentive care.
+? DETAIL
+The patients in the recent trials were told all of the following EXCEPT that
+= the tablets would repair the physical cause of their illness.
+- the tablets contained nothing that acts as a drug. ~ They were "told plainly" of this.
+- similar tablets had been of help to other people. ~ This was part of what they were told.
+- the body may react to the regular routine of being treated for an illness. ~ This too was explained to them.
+> told plainly that they contained no active drug
+! The second paragraph lists three things that patients were told. Repairing the physical cause is not among them.
+? INFER
+The author mentions the disappointment of patients who were given nothing in order to suggest that
+= the measured benefit of the tablets may be partly exaggerated.
+- the patients who were given nothing had been treated unkindly by the researchers. ~ The point concerns measurement, not manners.
+- the patients who took the tablets were not telling the truth about their relief. ~ The author does not doubt their honesty.
+- the trials ought to have used a real drug and not a tablet without one. ~ No such proposal is made.
+> her disappointment may push her score down
+! If the untreated group's scores are lowered by disappointment, the gap between the groups looks larger than the effect of the tablets alone.
+? TONE
+The author's attitude towards those who announce that "the mind can heal the body" is one of
+= scepticism about how far they stretch the evidence.
+- contempt for their lack of medical training. ~ Their training is not mentioned.
+- agreement with both their claim and their excitement. ~ The author says that the data support "something narrower".
+- alarm at the danger that their claim poses to patients. ~ No danger is described.
+> The data support something narrower.
+! "Enthusiasts have hurried" suggests haste, and the next sentence reduces the claim. The author accepts a limited version only.
+? ARGUE
+The author's conclusion about the ten-minute appointment would be most strengthened by evidence that
+= patients given the same drug report less pain when the doctor takes time to listen and explain.
+- patients who see their doctor for longer are more likely to be sent to a hospital for further tests. ~ More tests do not show that attention brings relief.
+- doctors who work in a hurry write prescriptions that are more difficult to read. ~ This is not connected with the relief of symptoms.
+- most patients say that they would like their appointments to last a little longer. ~ A preference is not evidence of an effect on suffering.
+> If a part of the relief comes from being attended to in a serious and orderly way
+! The conclusion depends on attention adding to relief. A comparison in which the drug is the same and only the attention differs would show exactly this.
+
+@passage rc-map-empire | history | medium | Drawing Before Ruling
+We picture maps as records: first there is a river, and then somebody draws it. The surveys that European empires carried out in Asia and Africa often worked in the opposite direction. The line came first, and the facts on the ground were made to follow it.
+
+Consider the boundary of a village. In many regions, before the surveyors arrived, land was understood through uses and not through edges. One family had the right to plant a field in the rains; herders could graze their animals there once the harvest was in; everyone could gather wood from the slope beyond. Such claims overlapped without contradiction, much as several people may use one street. A survey, however, required every plot to have one outline and one name beside it. What the paper could not hold, the law soon ceased to recognise. Herders found that a customary path had become a trespass, though nobody had decided to take it from them.
+
+It would be too simple to call this a plot. Many surveyors were careful men who prided themselves on accuracy and complained of officials who hurried them. Their errors were rarely lies. The difficulty was that their notion of accuracy was itself a theory about land: that it is a surface divided into parcels, each with an owner. By that standard the map was excellent. It was precise about a world that it was helping to bring into being.
+
+The lesson is not confined to empires. Any system that counts must first decide what is to count as one thing, and whatever falls between its boxes becomes difficult to see and easy to lose. The map-maker's question, "Where does this end?", sounds innocent. To people whose lives had depended on things not ending sharply, it was the beginning of the loss.
+? MAINIDEA
+The passage is chiefly concerned with showing that
+= colonial surveys reshaped rights in land by recording only what fitted their own idea of property.
+- colonial surveyors deliberately drew false maps in order to seize the best land from herders and farmers. ~ The author says it would be "too simple to call this a plot".
+- colonial maps were less accurate than the maps that villagers had already made for themselves. ~ Village maps are not mentioned, and the surveys were precise by their own standard.
+- colonial officials failed to rule well because they hurried the work of their best surveyors. ~ The hurry is a passing detail.
+> What the paper could not hold, the law soon ceased to recognise.
+! The argument is that surveys imposed single owners and sharp edges on overlapping uses, and so changed the reality that they claimed to record.
+? DETAIL
+According to the passage, land in many regions before the surveys was understood mainly in terms of
+= who could use it, for what purpose and at what time.
+- who had first drawn its outline and given it a name. ~ This describes the surveyors' approach.
+- how much wood, grain and grazing it could produce. ~ Products are mentioned as uses, not as a measure of the land.
+- how far it lay from the nearest street or river. ~ The street is used only in a comparison.
+> land was understood through uses and not through edges
+! Planting in the rains, grazing after the harvest and gathering wood are rights to use land in certain ways and seasons.
+? INFER
+The statement that the map was "precise about a world that it was helping to bring into being" implies that
+= the map became true partly because people were made to live by it.
+- the map was so detailed that no later survey of the region was ever needed. ~ Nothing is said about later surveys.
+- the map described the land as it had been in an earlier age. ~ The world in question was new, not old.
+- the map contained errors that its makers tried to conceal. ~ "Their errors were rarely lies."
+> The line came first, and the facts on the ground were made to follow it.
+! The outlines did not match earlier practice, but the law then enforced them. Reality came to match the map.
+? TONE
+The author's attitude towards the surveyors themselves is
+= critical of their assumptions but fair about their intentions.
+- admiring of their courage and grateful for their labour. ~ Their care is recognised, but the results are criticised.
+- scornful of their dishonesty and their love of power. ~ The author says that many were careful and seldom lied.
+- unconcerned, since only the officials were to blame. ~ The surveyors' notion of accuracy is the centre of the criticism.
+> Many surveyors were careful men who prided themselves on accuracy
+! The author defends them against the charge of plotting and then criticises the theory of land built into their work.
+? ARGUE
+Which of the following, if true, would most weaken the author's account?
+= Courts in the surveyed regions went on enforcing the seasonal rights of herders for generations after the maps were made.
+- Surveyors in other parts of the world were often criticised by the officials who had employed them. ~ Criticism of surveyors elsewhere leaves the effect on herders untouched.
+- Villagers in the surveyed regions sometimes helped the surveyors to find the corners of their fields. ~ Their help does not show that overlapping rights survived.
+- Herders in the surveyed regions had now and then quarrelled with farmers over grazing long before the first surveys took place. ~ Earlier quarrels do not show that rights were preserved afterwards.
+> a customary path had become a trespass
+! The account depends on unrecorded rights being lost in law. If courts continued to enforce them, the maps did not have the effect that is claimed.
+
+@passage rc-rewilding-doubt | environment | medium | Whose Wilderness?
+The idea of rewilding has an immediate appeal. Take away the sheep, block the drains, bring back the beaver, and let nature get on with it. After a century of conservation that often resembled gardening, with each rare flower guarded behind its own small fence, there is something refreshing in a plan whose first instruction is to do less.
+
+The results can be striking. Where rivers have been allowed to wander, floods downstream have become less severe; where grazing has stopped, woodland has returned faster than expected. Yet the word "nature" hides a decision. A hillside left alone in the presence of deer without wolves will not become the forest of a thousand years ago. It will become something new, shaped by the animals that happen to be present and by those that are missing. To choose which species to bring back, and which moment in the past to aim at, is still to choose.
+
+The harder questions concern people. The land described as empty in the brochures is seldom empty. It may be thinly settled, by families whose grandparents drained the very fields that are now to be flooded, and who hear in the phrase "giving the land back" a suggestion that they had no business being there. Where projects have been announced to such communities, they have met with cut fences and long lawsuits. Where farmers have been paid to manage the change, and allowed to argue about its pace, the beavers have generally been left in peace.
+
+None of this is a reason to abandon the project. It is a reason to abandon the modest pose. Rewilding is not a withdrawal of human beings from the landscape. It is one more thing that human beings do to it, and like the others it goes better when those who will live with the result have had a hand in the design.
+? MAINIDEA
+The author's central claim is that rewilding
+= is itself a human choice about land and should be planned with those who live there.
+- is certain to fail, because the forests of a thousand years ago cannot be restored. ~ The author says the results can be striking and does not want to abandon the project.
+- should replace all older methods of conservation, which were little better than gardening. ~ Older methods are teased, but no such replacement is urged.
+- succeeds only when the people who farm the land have agreed to move away from it. ~ Success came where farmers stayed and took part.
+> Rewilding is not a withdrawal of human beings from the landscape.
+! The passage shows that rewilding involves choices about species and periods and affects people. The conclusion rejects "the modest pose" and asks for shared design.
+? DETAIL
+According to the passage, projects have usually gone smoothly where
+= farmers were paid to take part and had a say in how fast things changed.
+- the land concerned had been empty for several generations. ~ The author says that such land is seldom empty.
+- wolves were brought back at the same time as the beavers. ~ Wolves are mentioned only as missing animals.
+- lawsuits had settled in advance the question of who owned the fields to be flooded. ~ Lawsuits are given as a sign of failure.
+> Where farmers have been paid to manage the change, and allowed to argue about its pace
+! The third paragraph contrasts projects that were announced to communities with those in which farmers were paid and consulted.
+? INFER
+The example of deer without wolves is intended to show that
+= leaving land alone does not return it to an earlier natural state.
+- deer do more damage to hillsides than sheep and cattle do. ~ The animals are not compared in this way.
+- wolves must be brought back before any project can begin. ~ The author draws no such rule.
+- forests grow more slowly now than they did in the past. ~ Woodland is said to have returned "faster than expected".
+> It will become something new
+! The mixture of species has changed, and so the outcome will differ from the old forest. Doing nothing is therefore not a way back.
+? TONE
+By "the modest pose", the author refers to rewilders' habit of
+= presenting a deliberate plan as if it were merely stepping aside.
+- claiming rather less success than their projects have really achieved. ~ The pose concerns their role, not their results.
+- asking for smaller payments than other conservation groups do. ~ Payments to the groups are not discussed.
+- admitting openly that they do not know what will happen. ~ This would be real modesty, not a pose.
+> a plan whose first instruction is to do less
+! Rewilders speak of letting nature get on with it, but they choose the species and the period. The author thinks that this modesty hides a decision.
+? ARGUE
+Which of the following would most strengthen the author's advice in the final paragraph?
+= Among projects of similar size and cost, those designed with local residents were far more likely to survive for ten years.
+- Among projects of similar size and cost, those situated near large cities received far more visitors during the summer months. ~ Visitor numbers say nothing about involving residents.
+- Some residents who opposed a project at first later admitted that they enjoyed watching the beavers. ~ This shows a change of mind without any sharing of the design.
+- Many rare flowers that had been guarded behind fences later died out in spite of all the care taken. ~ This criticises older methods but does not support shared design.
+> it goes better when those who will live with the result have had a hand in the design
+! The advice is that shared design produces better outcomes. A comparison of otherwise similar projects that shows this result supports it directly.
+
+@passage rc-sanctions | politics | medium | The Politics of Punishing Trade
+Economic sanctions occupy a comfortable place between words and war. When a government does something intolerable, its critics abroad feel that a stern statement is too little and an invasion far too much. To stop buying its oil or selling it machines seems both firm and clean. The popularity of sanctions owes a good deal to this feeling, and rather less to their record.
+
+Studies of past cases differ in their counts, but most agree that sanctions achieve their declared aim in a minority of them. They tend to succeed when the demand is small, when the target trades heavily with those who impose them, and when the threat is made before the disputed act and not after it. They tend to fail when the government is being asked, in effect, to give up power. A ruler who can survive only by refusing will refuse, however long the queues for bread.
+
+Worse, the pain does not always fall where it is aimed. Shortages create black markets, and black markets need permission; those who grant the permission are seldom the opponents of the regime. In several countries the ruling circle has emerged from years of sanctions richer than before, while the independent traders who might have challenged it were ruined.
+
+Defenders reply that failure to change a policy is not the only measure. Sanctions may weaken an army, warn other governments, or simply declare that a line has been crossed. These are serious purposes. But they are different purposes, and they call for different instruments: a ban on weapons parts for the first, perhaps, and not a ban on medicines. To move from one justification to the next as each breaks down is not a defence of the policy. It is a way of ensuring that the policy can never be found to have failed.
+? MAINIDEA
+Which of the following best expresses the author's overall position?
+= Sanctions should be judged against, and designed for, a clear purpose, since broad ones often fail or misfire.
+- Sanctions should be given up entirely, since they have never once forced a government to change its behaviour. ~ They achieve their aim "in a minority" of cases.
+- Sanctions should be applied more strictly, since most failures are caused by a lack of firmness. ~ The author blames other causes.
+- Sanctions should be preferred to war, since they harm only the rulers at whom they are directed. ~ The third paragraph says that the pain often falls elsewhere.
+> they are different purposes, and they call for different instruments
+! The author reviews the poor record and the side effects, and then criticises defenders who keep changing the purpose. The implied demand is for clear aims and matching tools.
+? DETAIL
+According to the passage, sanctions are more likely to succeed when
+= they are threatened before the act that they are meant to prevent.
+- they are aimed at a ruler whose survival depends on refusing. ~ In that case the ruler will refuse.
+- they are imposed by countries that trade very little with the target. ~ Success is linked with heavy trade.
+- they are combined with stern statements by other governments. ~ This combination is not discussed.
+> when the threat is made before the disputed act and not after it
+! The second paragraph gives three conditions, and the timing of the threat is one of them.
+? INFER
+What does the author imply by saying that "black markets need permission"?
+= Those close to the government can profit from the shortages that sanctions create.
+- Governments under sanctions usually pass laws that make smuggling legal for their own citizens. ~ The permission is informal; no such laws are mentioned.
+- Independent traders are quick to take over trade that has been banned. ~ They are said to have been ruined.
+- Countries that impose sanctions secretly allow some trade to continue. ~ The permission is granted inside the target country.
+> the ruling circle has emerged from years of sanctions richer than before
+! Illegal trade survives only if those in power allow it, and they are "seldom the opponents of the regime". So the favour, and the profit, go to insiders.
+? TONE
+In the final paragraph, the author's attitude towards the defenders of sanctions is best described as
+= respectful of their aims but critical of the way they argue.
+- dismissive of their aims and suspicious of their honesty. ~ The author calls the purposes serious.
+- persuaded by their aims and sorry to have doubted them. ~ The paragraph ends in criticism.
+- puzzled by their aims and unable to answer their case. ~ The author gives a clear answer.
+> These are serious purposes.
+! The author grants that the purposes are serious but objects to moving from one to another so that the policy can never be said to fail.
+? ARGUE
+The author's criticism in the last paragraph would lose much of its force if
+= governments stated all of their purposes at the outset and set a separate test for each.
+- governments admitted that sanctions are popular mainly because they feel firm and clean. ~ This would confirm a point made by the author.
+- sanctions were found to succeed slightly more often than earlier studies had suggested. ~ The criticism concerns shifting reasons, not the exact rate of success.
+- bans on medicines were found to be less common than bans on the parts of weapons. ~ How common each kind is does not affect the point about shifting reasons.
+> To move from one justification to the next as each breaks down is not a defence of the policy.
+! The charge is that purposes are changed after each failure. If they were all declared in advance, with a test for each, failure could be recognised and the charge would not hold.
+
+@passage rc-unreliable-narrator | literature | medium | Trusting a Liar
+Some of the best-loved novels are told by people whom we would not trust to describe a traffic accident. The narrator boasts, sulks, leaves things out or simply fails to understand what is in front of him. Critics call such a narrator unreliable, and new readers often feel cheated on meeting one. If the only voice in the book is lying, how are we to know what happened?
+
+The answer is that the voice is not alone. A second one runs beneath it: that of the author, who cannot speak directly but can arrange the evidence. When a butler insists for three pages that he was not in the least disappointed, the length of the denial informs us that he was. When a narrator reports that his friends fell silent as he entered and thinks nothing of it, we think something of it. The reader is placed in the position of a guest at a dinner party who catches the hostess's eye while a bore is talking. Nothing is said, and everything is understood.
+
+This collaboration has its price. It depends on standards that author and reader share, and such standards shift. A narrator who seemed merely cheerful to readers of one century may strike the next as a monster, and it is not always clear whether the author would be delighted or horrified by the discovery. Some critics therefore wish to drop the term, on the ground that it tells us more about the critic than about the book.
+
+That seems too hasty. That a signal may be misread does not show that none was sent. What the difficulty teaches is humility: when we catch a narrator in a lie, we should also ask what in us was so ready to notice it. The unreliable narrator trains us, in the end, to listen to the reliable ones with the same attention.
+? MAINIDEA
+The main purpose of the passage is to
+= explain how readers see through an unreliable narrator and defend the idea against its critics.
+- advise new writers to avoid narrators who are likely to confuse or annoy their readers. ~ The passage values such narrators.
+- prove that novels told by dishonest narrators are in every way superior to those told by honest ones. ~ No such ranking is made.
+- describe the history of the unreliable narrator from the earliest novels to the present. ~ One remark on changing readers is not a history.
+> The answer is that the voice is not alone.
+! The first two paragraphs explain how we see past the narrator; the last two raise an objection to the term and reject it as hasty.
+? DETAIL
+Some critics want to give up the term "unreliable narrator" because, in their view, it
+= reveals the critic's own standards more than any quality of the book.
+- makes new readers of novels feel cheated when they first come across it. ~ The narrator, not the term, has this effect.
+- has been applied to too many novels that are widely loved. ~ This reason is not given.
+- hides the fact that every author tells lies in some degree. ~ No such claim is made by the critics.
+> it tells us more about the critic than about the book
+! The third paragraph reports their ground in almost the same words.
+? INFER
+The example of the butler suggests that readers can learn the truth from
+= the manner in which something is said, even when what is said is false.
+- the statements of other characters who contradict the narrator openly. ~ No other character speaks in the example.
+- the author's own comments, which are placed beside the narrator's words. ~ The author "cannot speak directly".
+- the length of a novel, since long novels contain more contradictions. ~ It is the length of the denial that matters.
+> the length of the denial informs us that he was
+! He says that he was not disappointed, but he takes three pages to say it. The manner betrays what the words deny.
+? TONE
+The comparison with a guest at a dinner party conveys the author's sense that reading such novels is
+= a pleasure of silent, shared understanding.
+- a duty that must be endured with politeness. ~ Only the bore's talk has to be endured; the shared glance is the pleasure.
+- a contest in which the reader defeats the author. ~ Author and reader are on the same side.
+- a source of embarrassment for an honest reader. ~ No embarrassment is suggested.
+> Nothing is said, and everything is understood.
+! The guest and the hostess share a look over the bore's head. The author presents reader and writer as friendly accomplices.
+? ARGUE
+The author answers the critics by relying on the principle that
+= a message may be real even though people sometimes fail to interpret it correctly.
+- a message has value only when it is understood in the same way by everybody. ~ This would support the critics.
+- a critic has no right to judge books that were written in an earlier century. ~ The author advises humility, not silence.
+- a reader's first impression of a narrator is usually the most accurate one. ~ First impressions are not defended.
+> That a signal may be misread does not show that none was sent.
+! The critics move from changing interpretations to the conclusion that the quality lies only in the critic. The author replies that misreading a signal does not prove that there was no signal.

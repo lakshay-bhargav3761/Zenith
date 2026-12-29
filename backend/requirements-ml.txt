@@ -1,0 +1,10 @@
+# Heavy, optional ML / OCR dependencies. Installed in the worker image.
+# Without them the pipeline degrades gracefully: embeddings fall back to a
+# hashing embedder and scanned / handwritten pages are flagged "Needs Review".
+-r requirements.txt
+torch==2.5.1
+sentence-transformers==3.3.1
+paddlepaddle==2.6.2
+paddleocr==2.9.1
+transformers==4.47.1   # TrOCR handwriting recognition (microsoft/trocr-base-handwritten)
+pix2tex==0.1.4         # LaTeX OCR for mathematical regions

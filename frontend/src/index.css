@@ -1,0 +1,143 @@
+@import "tailwindcss";
+@import "@fontsource-variable/manrope";
+@import "katex/dist/katex.min.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---- Zenith design tokens ---- */
+:root {
+  /* Light theme: warm paper, ink text, deeper gold for contrast */
+  --bg: #f6f3ec;
+  --bg-2: #efeadf;
+  --surface: #ffffff;
+  --surface-2: #faf8f3;
+  --gold: #946f2f;
+  --gold-hi: #b38843;
+  --gold-muted: #7d6236;
+  --fg: #1b1915;
+  --fg-2: #5b574f;
+  --fg-3: #8a857b;
+  --border: rgba(148, 111, 47, 0.2);
+  --border-strong: rgba(148, 111, 47, 0.36);
+  --glass: rgba(255, 255, 255, 0.72);
+  --ring: rgba(148, 111, 47, 0.45);
+  --success: #2f7a55;
+  --danger: #b3412f;
+  --warning: #a66a12;
+  --info: #3c6a92;
+  --shadow: 0 1px 2px rgba(40, 30, 10, 0.05), 0 8px 24px -12px rgba(40, 30, 10, 0.12);
+  --chart-1: #946f2f;
+  --chart-2: #3c6a92;
+  --chart-3: #2f7a55;
+  --chart-4: #b3412f;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #090a0c;
+  --bg-2: #0d0f12;
+  --surface: #111317;
+  --surface-2: #0d0f12;
+  --gold: #d4af70;
+  --gold-hi: #e5c58a;
+  --gold-muted: #a98a55;
+  --fg: #f5f2eb;
+  --fg-2: #a5a5a5;
+  --fg-3: #75767a;
+  --border: rgba(212, 175, 112, 0.18);
+  --border-strong: rgba(212, 175, 112, 0.32);
+  --glass: rgba(17, 19, 23, 0.62);
+  --ring: rgba(212, 175, 112, 0.5);
+  --success: #6fbf8f;
+  --danger: #e27d6a;
+  --warning: #e0b25c;
+  --info: #7fa7cf;
+  --shadow: 0 1px 0 rgba(255, 255, 255, 0.02) inset, 0 12px 32px -16px rgba(0, 0, 0, 0.6);
+  --chart-1: #d4af70;
+  --chart-2: #7fa7cf;
+  --chart-3: #6fbf8f;
+  --chart-4: #e27d6a;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-bg: var(--bg);
+  --color-bg-2: var(--bg-2);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-gold: var(--gold);
+  --color-gold-hi: var(--gold-hi);
+  --color-gold-muted: var(--gold-muted);
+  --color-fg: var(--fg);
+  --color-fg-2: var(--fg-2);
+  --color-fg-3: var(--fg-3);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-success: var(--success);
+  --color-danger: var(--danger);
+  --color-warning: var(--warning);
+  --color-info: var(--info);
+  --shadow-soft: var(--shadow);
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; }
+  body {
+    @apply bg-bg text-fg font-sans antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+  * { border-color: var(--border); }
+  ::selection { background: color-mix(in oklab, var(--gold) 35%, transparent); }
+  :focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; border-radius: 6px; }
+  h1, h2, h3, h4 { letter-spacing: -0.015em; }
+  input, textarea, select { font: inherit; }
+  table { border-collapse: collapse; }
+}
+
+@layer components {
+  .glass {
+    background: var(--glass);
+    backdrop-filter: blur(14px) saturate(140%);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+  }
+  .card {
+    @apply rounded-2xl border border-line bg-surface shadow-soft;
+  }
+  .eyebrow {
+    @apply text-[11px] font-semibold tracking-[0.18em] text-gold-muted uppercase;
+  }
+  .gold-text { color: var(--gold); }
+  .hairline { background: linear-gradient(90deg, transparent, var(--border-strong), transparent); height: 1px; }
+  /* Exam countdown: glass panel with a soft champagne glow. */
+  .countdown {
+    @apply rounded-3xl border;
+    border-color: color-mix(in oklab, var(--gold) 38%, transparent);
+    background: color-mix(in oklab, var(--surface) 78%, transparent);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 0 36px -8px color-mix(in oklab, var(--gold) 34%, transparent), inset 0 0 28px -14px color-mix(in oklab, var(--gold) 40%, transparent);
+  }
+  .countdown-cell {
+    @apply rounded-2xl border px-3 py-3 sm:px-5 sm:py-4;
+    border-color: color-mix(in oklab, var(--gold) 26%, transparent);
+    background: color-mix(in oklab, var(--bg) 60%, transparent);
+  }
+  .countdown-digits { color: var(--gold-hi); text-shadow: 0 0 22px color-mix(in oklab, var(--gold) 38%, transparent); }
+  /* The question screen scrolls inside itself, so it does not need the page scrollbar space. */
+  html:has(.focus-mode) { overflow: hidden; scrollbar-gutter: auto; }
+  .prose-q p { margin: 0.5rem 0; line-height: 1.7; }
+  .prose-q table { margin: 0.75rem 0; font-size: 0.875rem; width: auto; }
+  .prose-q th, .prose-q td { border: 1px solid var(--border-strong); padding: 0.35rem 0.7rem; text-align: left; }
+  .prose-q th { background: var(--surface-2); font-weight: 600; }
+  .scrollbar-thin { scrollbar-width: thin; scrollbar-color: var(--border-strong) transparent; }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+
+/* Dialogs and menus lock page scrolling and add a margin where the scrollbar was. That space is already reserved
+   (scrollbar-gutter above), so the extra margin would make the whole page jump sideways. */
+html body[data-scroll-locked] { margin-right: 0 !important; }

@@ -1,0 +1,257 @@
+@jumble pj-lighthouse | history | easy
+1 For centuries, sailors near rocky coasts depended on the light of a lighthouse.
+2 That light had to be tended every night by a keeper who lived beside it.
+3 The keeper's life was lonely, for supply boats came only when the sea was calm.
+4 When machines began to run the lamps, this lonely job slowly disappeared.
+^ That light | The keeper's life | this lonely job
+! Sentence 1 introduces the lighthouse. "That light" picks it up and brings in the keeper, whose life is described next. "This lonely job" sums up the keeper's life and closes the paragraph.
+@jumble pj-street-food | economics | easy
+1 A new food stall usually opens where many people already pass by.
+2 Once it has regular customers, other sellers notice and set up beside it.
+3 This cluster of stalls then draws people who would not have come for one stall alone.
+4 In this way, sellers who look like rivals end up helping each other.
+^ it has regular customers | This cluster of stalls | In this way
+! The first stall must open before it can have customers. The arrival of other sellers makes "this cluster". "In this way" draws the conclusion from the whole process.
+@jumble pj-yawning | psychology | easy
+1 Yawning is easy to catch from other people.
+2 Even reading about it, as you are doing now, can set it off.
+3 One explanation for this is that we copy the feelings of those around us.
+4 If that explanation is right, we should catch yawns more often from friends than from strangers.
+^ Even reading about it | One explanation for this | If that explanation is right
+! "It" in the second sentence needs "yawning" before it. "One explanation for this" follows the facts to be explained, and "that explanation" must come after the explanation has been given.
+@jumble pj-mangrove | environment | easy
+1 Mangrove trees grow in the salty mud where rivers meet the sea.
+2 Their tangled roots stand above the mud like a fence.
+3 This fence slows the waves during a storm and holds the soil in place.
+4 Villages that have cut it down have often lost land to the sea.
+^ Their tangled roots | This fence | have cut it down
+! "Their" refers to the trees. The roots are compared to a fence, and "this fence" takes up the comparison. The last sentence shows what happens when "it", the fence of trees, is removed.
+@jumble pj-dictionary | literature | easy
+1 Many people think that a dictionary tells us how words ought to be used.
+2 Most dictionary makers, however, say that they only record how words are used.
+3 To do this, they collect thousands of examples from books, newspapers and speech.
+4 When enough of these examples show a new meaning, it goes into the next edition.
+^ however | To do this | these examples
+! The common belief comes first and "however" corrects it. "To do this" means to record use, and "these examples" refers to the collection just mentioned.
+@jumble pj-queue | sociology | easy
+1 A queue is one of the simplest forms of fairness.
+2 It asks only one question of each person: who came first?
+3 Because the rule is so simple, strangers can follow it without anyone in charge.
+4 That is why a person who jumps the line makes even quiet people angry.
+^ It asks only one question | Because the rule is so simple | That is why
+! "It" stands for the queue. The one question is "the rule" that is called simple. "That is why" gives the result: breaking a rule that everyone keeps freely causes anger.
+
+@jumble pj-antibiotic | science | medium
+1 Bacteria that survive a course of antibiotics are not a random sample of the original population.
+2 They tend to be the ones whose chance mutations gave them some protection.
+3 With their competitors gone, these survivors multiply and pass the protection on.
+4 A treatment stopped too early can therefore leave behind an infection harder to cure than the first.
+^ They tend to be | these survivors | therefore
+! "They" are the survivors named in the first sentence. The second sentence explains their advantage, the third what they do with it, and "therefore" introduces the practical consequence.
+@jumble pj-price-fame | economics | medium
+1 It is natural to suppose that the most popular song in a given year must be the best one on offer.
+2 Experiments with online music stores suggest that the matter is less simple.
+3 When listeners could see earlier download counts, small early leads grew into enormous ones, and different songs won in different trials.
+4 Popularity, it seems, is partly a record of quality and partly a record of who happened to go first.
+^ the matter is less simple | When listeners could see earlier download counts | it seems
+! The common assumption is stated and then doubted. The third sentence gives the experimental result behind the doubt, and "it seems" introduces the conclusion drawn from it.
+@jumble pj-ruins | history | medium
+1 Abandoned cities are often explained by a single dramatic event, such as an invasion or a drought.
+2 Archaeologists who examine the rubbish heaps usually find a slower story.
+3 Imported goods become rarer, repairs are made with poorer materials, and whole streets are given over to goats.
+4 By the time the famous catastrophe arrives, there is sometimes hardly anyone left for it to ruin.
+^ a slower story | Imported goods become rarer | the famous catastrophe
+! The "slower story" is set against the "single dramatic event". Its details follow, and the last sentence returns to the catastrophe of the opening with an ironic conclusion.
+@jumble pj-empathy | philosophy | medium
+1 We are often advised to put ourselves in another person's place before we judge him.
+2 The advice is sound, but it hides a difficulty.
+3 What we tend to imagine is ourselves in his circumstances, with our own habits and fears intact.
+4 To understand him, we would have to imagine having his as well.
+^ The advice is sound | What we tend to imagine | having his as well
+! "The advice" refers to the opening sentence. The third sentence states the "difficulty", and "his" in the last sentence means his habits and fears, contrasted with "our own".
+@jumble pj-city-trees | environment | medium
+1 City councils like to announce how many trees they have planted.
+2 The figure is impressive and easy to photograph, but it says little about shade.
+3 A sapling gives almost none for its first ten years, and many saplings do not live that long.
+4 Councils that are serious about heat would do better to count the old trees they have managed to keep.
+^ The figure is impressive | gives almost none | Councils that are serious about heat
+! "The figure" is the number of trees planted. "Almost none" depends on "shade" just before it. The last sentence offers a better measure than the one criticised.
+@jumble pj-minutes | politics | medium
+1 Those who take the minutes of a meeting have more power than their modest title suggests.
+2 They decide which of many remarks was a decision and which was only talk.
+3 Months later, when memories have faded, their summary is treated as what took place.
+4 Experienced members accordingly read the draft with more care than they gave to the debate.
+^ They decide | their summary | accordingly
+! "They" are the takers of minutes. The second sentence explains the power, the third shows how it lasts, and "accordingly" introduces the way experienced members respond.
+
+@jumble pj-hard-irony | philosophy | hard
+1 Scepticism is usually pictured as the refusal to be satisfied with any amount of evidence.
+2 In its ancient form it was closer to the opposite, a way of being satisfied without it.
+3 The sceptic set arguments of equal strength against each other until the wish to settle the question fell away.
+4 What was left was not despair at knowing nothing but a calm that knowing had never supplied.
+^ In its ancient form it was closer to the opposite | until the wish to settle the question fell away | What was left
+! "The opposite" needs the usual picture before it. The third sentence describes the ancient method, and "what was left" names the state that remains after the wish has fallen away.
+@jumble pj-hard-archive | history | hard
+1 Archives are commonly imagined as places where the past is kept.
+2 They are at least as much places where it has been discarded, since no institution can afford to preserve more than a sliver of its paper.
+3 The historian who works in them inherits these earlier acts of discarding, generally without any note of what was lost.
+4 Silence in the record may accordingly mean that nothing happened, or that a clerk thought it not worth a shelf.
+^ They are at least as much | these earlier acts of discarding | accordingly
+! "They" refers to archives and corrects the first picture. "These earlier acts" points back to the discarding just described, and the last sentence draws the lesson about silence.
+@jumble pj-hard-metaphor | literature | hard
+1 A metaphor that has succeeded completely can no longer be seen.
+2 Nobody who speaks of the leg of a table is conscious of having compared furniture to an animal.
+3 Such expressions are called dead, though it might be fairer to say that they have been naturalised.
+4 They now have all the rights of ordinary words, including the right to be used without a thought for their origins.
+^ Nobody who speaks of the leg of a table | Such expressions | They now have all the rights
+! The second sentence illustrates the first. "Such expressions" refers to cases like the leg of a table, and the last sentence extends the image of being "naturalised" with talk of rights.
+@jumble pj-hard-risk | economics | hard
+1 An insurer who offers cover against fire at a single price will find that it appeals most to those with something to fear.
+2 Their claims oblige him to raise the price, whereupon the most careful of his customers leave.
+3 Each departure worsens the average risk of those who stay, and so prepares the next increase.
+4 A market may in this way unravel to nothing, though at every stage there were people willing to buy at a price that would have paid for them.
+^ Their claims | Each departure | in this way
+! "Their" refers to those with something to fear. "Each departure" takes up the leaving of careful customers, and "in this way" gathers up the whole spiral.
+@jumble pj-hard-consciousness | psychology | hard
+1 When we introspect, we have the impression of looking inward at what is already there.
+2 Experiments in which people confidently justify choices that they never made cast doubt on this impression.
+3 The justifications are fluent, sincere and indistinguishable from those offered for real choices.
+4 It may be that in both cases we are less like witnesses to our reasons than like advocates who have been handed the brief.
+^ cast doubt on this impression | The justifications are fluent | in both cases
+! "This impression" needs the first sentence. "The justifications" are those given in the experiments, and "both cases" means real choices and those never made, which are first compared in the third sentence.
+@jumble pj-hard-custom | sociology | hard
+1 A custom is never so visible as at the moment when it begins to fail.
+2 While it is secure, those who follow it do not experience themselves as following anything.
+3 It is only when somebody omits the bow, or arrives without the expected gift, that the others learn what they had been relying upon.
+4 By then they are defending the custom, which is a different activity from having it.
+^ While it is secure | It is only when somebody omits the bow | By then
+! The second sentence explains the paradox of the first by describing the secure custom. The third turns to its breach, and "by then" refers to the moment at which the others have learned what they relied on.
+
+@odd os-tea | history | easy
+1 Tea was first drunk in China as a kind of medicine.
+2 Over time, people there came to enjoy it as an everyday drink.
+3 Traders later carried it to other parts of Asia and then to Europe.
+4 In each new place, people found their own way of preparing it.
+x Black tea and green tea are made from the leaves of the same plant. ~ It is about how kinds of tea are made, while the others follow the spread of tea from place to place through time.
+! The four sentences form a story in time: tea begins in China as a medicine, becomes an everyday drink there, travels, and is changed "in each new place".
+@odd os-sleep | psychology | easy
+1 Sleep helps the brain to sort what it has learned during the day.
+2 In one kind of test, people learn a list of words in the evening.
+3 Those who then sleep well remember more of the list than those who stay awake.
+4 This is why studying all night before a test is often a poor plan.
+x Most adults find it hard to sleep in a room that is too warm. ~ It concerns what disturbs sleep, while the others concern the effect of sleep on memory.
+! The paragraph states that sleep helps learning, describes a test, gives the result and draws the advice "This is why".
+@odd os-library | sociology | easy
+1 A public library lends out much more than books.
+2 In many towns, people go there to use a computer or to fill in a form.
+3 Some libraries even lend tools, toys and musical instruments.
+4 For people with little money, such services can matter more than the shelves of novels.
+x The oldest libraries kept their books chained to the desks. ~ It looks back to the history of libraries, while the others describe what libraries offer today.
+! The first sentence says that a library lends more than books. The next two give examples (a computer, tools, toys), and "such services" refers back to them.
+@odd os-camel | science | easy
+1 Many people believe that a camel keeps water in its hump.
+2 In fact, the hump is made mostly of fat.
+3 When food is hard to find, the camel's body uses up this fat.
+4 As it does so, the hump becomes smaller and may lean to one side.
+x Camels have been used for a very long time to carry goods across deserts. ~ It is about the use that people make of camels, while the others explain what the hump is.
+! The belief is corrected by "In fact", "this fat" refers to the hump, and the last sentence shows what happens as the fat is used.
+@odd os-plastic-bag | environment | easy
+1 A cloth bag is often said to be better for the earth than a plastic one.
+2 This is true only if the bag is used many times.
+3 Growing cotton takes a great deal of water, and making the cloth uses energy.
+4 A cloth bag that lies in a cupboard has therefore done more harm than good.
+x Plastic was once praised because it could be made into any shape. ~ It is about the early fame of plastic, while the others weigh up when a cloth bag is worthwhile.
+! The claim in the first sentence is limited by the second, supported by the cost of cotton and completed with "therefore".
+@odd os-referee | politics | easy
+1 A good referee is hardly noticed during a match.
+2 The players know the rules and trust that they will be applied in the same way to both sides.
+3 Because of this trust, they can put all their effort into the game.
+4 Good courts do the same service for a country.
+x A referee in some sports may now watch a video before giving a decision. ~ It is about a method used by referees, while the others compare fair rules in a match with fair courts.
+! "This trust" refers to the trust described just before it, and "the same service" carries the idea from the match to the courts.
+
+@odd os-gps | science | medium
+1 People who follow spoken directions reach an unfamiliar address with less effort than those who use a map.
+2 They are also less able to draw the route afterwards or to find a way round a blocked road.
+3 The directions, it seems, spare us the very effort by which we would have come to know the place.
+4 What we gain in convenience on the first journey, we lose on every journey that follows.
+x The satellites on which such directions depend must correct their clocks for effects predicted by relativity. ~ It concerns the technology behind the directions, while the others concern what following them does to our knowledge of a place.
+! The paragraph sets an advantage against a loss, explains the loss by the missing effort and ends by weighing the two.
+@odd os-second-language | psychology | medium
+1 Some people report that they feel like a different person when they speak a foreign language.
+2 One reason may be that the words of childhood carry memories which the later language lacks.
+3 An insult in it stings less, and a declaration of love sounds slightly like a quotation.
+4 The same distance may explain why people make cooler decisions when a problem is put to them in the foreign tongue.
+x Children who hear two languages at home may start to speak a little later than others. ~ It is about how children acquire speech, while the others are about the emotional distance adults feel in a foreign language.
+! "The later language" is taken up by "in it", and "the same distance" refers to the weaker emotional force that has just been illustrated.
+@odd os-museum-loss | history | medium
+1 Museums can display only a small part of what they own.
+2 The rest lies in storerooms, seen by a few specialists and a great many moths.
+3 Some curators have proposed that these unseen objects should be lent to schools and town halls.
+4 Their opponents reply that an object which is safe and unseen is better than one which is seen and broken.
+x The earliest museums grew out of the private collections of wealthy men who wished to impress their guests. ~ It is about the origin of museums, while the others concern the debate over stored objects.
+! "The rest" depends on "a small part", "these unseen objects" are those in storerooms, and "their opponents" are the opponents of the curators.
+@odd os-meeting-silence | sociology | medium
+1 When a manager asks a meeting whether anyone objects and nobody answers, she is apt to record agreement.
+2 Each of those present, however, may be waiting for somebody else to speak first.
+3 Looking round the table, he sees only calm faces and concludes that his doubts are his alone.
+4 A plan that everybody privately distrusts can thus be adopted without a single vote against it.
+x A meeting that is held standing up tends to finish sooner than one at which everybody sits. ~ It is about the length of meetings, while the others explain how silence is mistaken for agreement.
+! The paragraph moves from the silence to its hidden cause, to the mistaken conclusion of each person, and to the result introduced by "thus".
+@odd os-seed-vault | environment | medium
+1 Modern farms rely on a handful of varieties that give very large harvests.
+2 A field in which every plant is alike is also a field in which every plant has the same weakness.
+3 When a new disease finds that weakness, it does not stop at one plant.
+4 The unfashionable varieties kept by small farmers are therefore a form of insurance for everyone else.
+x Farmers in some regions sow their seeds by the phases of the moon. ~ It is about a sowing custom, while the others argue that sameness is risky and variety protects.
+! "That weakness" takes up "the same weakness", and "therefore" draws the value of old varieties from the danger of uniform fields.
+@odd os-biographer | literature | medium
+1 The biographer knows how the story ends, and this is his chief temptation.
+2 He is inclined to find the general in the boy who arranged his toy soldiers and the poet in the girl who liked rain.
+3 Thousands of children did the same and grew up to keep accounts.
+4 A life looks like a destiny only to someone who has begun by reading its last page.
+x The letters that a biographer has quoted are often sold for larger sums afterwards. ~ It is about the sale of letters, while the others warn against reading a life backwards from its ending.
+! The first sentence names the temptation of the biographer. The second illustrates it with the general and the poet, the third deflates it, and the fourth sums up the danger of reading a life from its last page.
+
+@odd os-hard-neutral | philosophy | hard
+1 To describe a disagreement neutrally, one must choose words that both parties would accept.
+2 In the most serious disagreements, no such words exist, because the vocabulary is itself a part of what is in dispute.
+3 Those who call a border "disputed" have already denied the claim of the side that holds the dispute to be imaginary.
+4 The neutral observer may therefore be not someone who has taken no side but someone who has not noticed which side her language took.
+x Disputes that are submitted to a neutral mediator are, on the whole, settled more cheaply than those that are taken to court. ~ It concerns the cost of settling disputes, while the others argue that a neutral vocabulary may be unavailable.
+! The paragraph states a condition of neutrality, denies that it can always be met, gives an example and draws a conclusion with "therefore". The odd sentence shares only the word "neutral".
+@odd os-hard-expert | psychology | hard
+1 The expert's difficulty in explaining what she does is often taken for modesty or impatience.
+2 It is more probably a consequence of the way in which skill is acquired.
+3 Steps that once needed attention have been joined together until they no longer present themselves to the mind as steps.
+4 She cannot tell the beginner what she is leaving out, since from where she stands nothing has been left out.
+x The beginner, for his part, commonly overestimates his ability after his first few successes. ~ It concerns the beginner's judgment of himself, while the others explain why the expert cannot describe her own skill.
+! "It" in the second sentence is the expert's difficulty. The third explains it by the joining of steps, and the fourth gives the result. The odd sentence changes the subject to the beginner's confidence.
+@odd os-hard-growth | economics | hard
+1 The national accounts record a meal that is bought but not one that is cooked at home.
+2 If two households were to cook for each other and exchange payment, the economy would appear to have grown, though nobody had eaten more.
+3 This is not a mistake in the statistics, which were designed to measure what passes through markets.
+4 The mistake lies with those who read them as a measure of what is worth having.
+x The first systematic national accounts were drawn up in the decades when governments were anxious about unemployment. ~ It gives the origin of the accounts, while the others explain what they leave out and how they are misread.
+! "This" refers to the oddity of the two households, and "the mistake" of the last sentence corrects "not a mistake" in the third.
+@odd os-hard-photograph | literature | hard
+1 A photograph seems to offer a scene without a teller.
+2 Yet somebody chose to stand here and not there, to wait for this instant and to leave the rest of the street outside the frame.
+3 These decisions are at least as consequential as a novelist's, and considerably less likely to be noticed.
+4 The camera's reputation for honesty is thus the most useful of its tricks.
+x Early photographs required the sitter to remain motionless for so long that hidden supports were used to hold the head. ~ It is a fact about early technique, while the others argue that the camera's apparent lack of a teller is misleading.
+! "Yet" opposes the first impression, "these decisions" refers to the choices listed, and "thus" concludes that the reputation for honesty hides them.
+@odd os-hard-law | politics | hard
+1 A law that is enforced against everyone soon attracts the critics who will improve it or have it repealed.
+2 One that is enforced only now and then may survive indefinitely, since most people have no occasion to complain of it.
+3 It remains available, however, to any official who should wish to make trouble for a particular person.
+4 What appears to be leniency may in this way amount to a store of arbitrary power.
+x Laws written in plain language are more often obeyed than those that only lawyers are able to follow. ~ It is about the wording of laws, while the others are about the danger of laws that are seldom enforced.
+! The first two sentences contrast full with occasional enforcement. "It remains available" refers to the seldom-enforced law, and the last sentence names what such leniency becomes.
+@odd os-hard-restoration | history | hard
+1 To restore a building to its original state is to assume that it had one.
+2 A cathedral that took three centuries to complete was, at no moment, the building that its first architect had in mind.
+3 The restorer who strips away the later chapels in search of the true church is therefore producing a structure that nobody has ever seen.
+4 He may do it beautifully, but he should not call it a return.
+x Cathedrals were often financed by the sale of relics and by gifts from merchants anxious about their souls. ~ It is about how cathedrals were paid for, while the others question the idea of an original state.
+! The assumption of the first sentence is tested by the example of the second, "therefore" draws the result, and the last sentence passes judgment on the restorer.

@@ -1,0 +1,30 @@
+# Automatic HTTPS (Let's Encrypt) for {$ZENITH_DOMAIN}. /api goes to FastAPI, everything else to the SPA.
+{$ZENITH_DOMAIN} {
+    encode gzip zstd
+
+    header {
+        Strict-Transport-Security "max-age=31536000; includeSubDomains"
+        X-Content-Type-Options nosniff
+        Referrer-Policy strict-origin-when-cross-origin
+        -Server
+    }
+
+    # Large uploads arrive in 8 MB parts; allow some headroom.
+    request_body {
+        max_size 16MB
+    }
+
+    handle /api/* {
+        reverse_proxy api:8000
+    }
+
+    handle {
+        reverse_proxy web:80
+    }
+}
+
+# Presigned download links for uploaded resources (MinIO). Host header is passed through,
+# so S3 signatures made for files.{$ZENITH_DOMAIN} stay valid.
+files.{$ZENITH_DOMAIN} {
+    reverse_proxy minio:9000
+}

@@ -1,0 +1,131 @@
+# Production-style stack: docker compose up -d --build
+# Needs a .env next to this file (copy .env.example) and DNS for ZENITH_DOMAIN and files.ZENITH_DOMAIN.
+name: zenith
+
+x-backend: &backend
+  build: { context: ./backend }
+  image: zenith-backend:latest
+  env_file: .env
+  environment:
+    ENVIRONMENT: production
+    DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-zenith}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-zenith}
+    REDIS_URL: redis://redis:6379/0
+    QDRANT_URL: http://qdrant:6333
+    STORAGE_BACKEND: s3
+    S3_ENDPOINT_URL: http://minio:9000
+    S3_PUBLIC_ENDPOINT_URL: https://files.${ZENITH_DOMAIN}
+    S3_ACCESS_KEY: ${MINIO_ROOT_USER}
+    S3_SECRET_KEY: ${MINIO_ROOT_PASSWORD}
+    LOCAL_STORAGE_DIR: /data/storage
+    FRONTEND_URL: https://${ZENITH_DOMAIN}
+    BACKEND_URL: https://${ZENITH_DOMAIN}
+    CORS_ORIGINS: '["https://${ZENITH_DOMAIN}"]'
+    COOKIE_SECURE: "true"
+  volumes:
+    - appdata:/data
+  depends_on:
+    postgres: { condition: service_healthy }
+    redis: { condition: service_healthy }
+    qdrant: { condition: service_started }
+    minio: { condition: service_healthy }
+  restart: unless-stopped
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-zenith}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-zenith}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-zenith}"]
+      interval: 10s
+      retries: 5
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes: [redisdata:/data]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+    restart: unless-stopped
+
+  qdrant:
+    image: qdrant/qdrant:v1.12.5
+    volumes: [qdrantdata:/qdrant/storage]
+    restart: unless-stopped
+
+  minio:
+    image: minio/minio:RELEASE.2024-12-18T13-15-44Z
+    command: ["server", "/data"]
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER:?set MINIO_ROOT_USER in .env}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD:?set MINIO_ROOT_PASSWORD in .env}
+      # Needed for server-side encryption (SSE-S3) of stored files. Format: <name>:<base64 32 bytes>
+      MINIO_KMS_SECRET_KEY: ${MINIO_KMS_SECRET_KEY:?set MINIO_KMS_SECRET_KEY in .env}
+    volumes: [miniodata:/data]
+    healthcheck:
+      test: ["CMD", "mc", "ready", "local"]
+      interval: 10s
+      retries: 5
+    restart: unless-stopped
+
+  minio-init:
+    image: minio/mc:RELEASE.2024-11-21T17-21-54Z
+    depends_on:
+      minio: { condition: service_healthy }
+    entrypoint: >
+      /bin/sh -c "mc alias set z http://minio:9000 $$MINIO_ROOT_USER $$MINIO_ROOT_PASSWORD &&
+                  mc mb --ignore-existing z/${S3_BUCKET:-zenith-resources} &&
+                  mc anonymous set none z/${S3_BUCKET:-zenith-resources}"
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+    restart: "no"
+
+  api:
+    <<: *backend
+    command: ["api"]
+    expose: ["8000"]
+
+  worker:
+    <<: *backend
+    build:
+      context: ./backend
+      args: { INSTALL_ML: "${INSTALL_ML:-0}" }
+    image: zenith-worker:latest
+    command: ["worker"]
+
+  beat:
+    <<: *backend
+    command: ["beat"]
+
+  web:
+    build: { context: ./frontend }
+    image: zenith-web:latest
+    expose: ["80"]
+    restart: unless-stopped
+
+  caddy:
+    image: caddy:2.8-alpine
+    ports: ["80:80", "443:443", "443:443/udp"]
+    environment:
+      ZENITH_DOMAIN: ${ZENITH_DOMAIN:?set ZENITH_DOMAIN in .env}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddydata:/data
+      - caddyconfig:/config
+    depends_on: [api, web, minio]
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  redisdata:
+  qdrantdata:
+  miniodata:
+  appdata:
+  caddydata:
+  caddyconfig:

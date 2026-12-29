@@ -1,0 +1,440 @@
+@passage rc-measure-target | economics | hard | When the Yardstick Bends
+It has become almost proverbial among administrators that a measure, once adopted as a target, ceases to be a good measure. The maxim is usually illustrated by tales of perversity: the surgeons who decline desperate cases to protect their survival rates, the police who reclassify burglaries as lost property. Told in this way, it is a maxim about cheating, and it invites the obvious remedy of better auditing. I want to suggest that the more troubling version of the phenomenon would survive in a world of perfect honesty.
+
+An indicator is chosen because, under existing conditions, it moves together with something that we value but cannot readily observe. Test scores accompany learning; citations accompany intellectual influence. The correlation holds, however, by courtesy of a multitude of motives and habits that nobody thought to list, since nobody was aware of relying on them. The teacher whose pupils scored well did so while attending to a hundred things of which the score was a by-product. Reward the score, and she need not falsify a single paper for the relation to decay. It is enough that she should, in perfect good faith, regard the score as what she has been asked to produce. The hundred things are not forbidden; they are merely no longer anybody's business.
+
+What is lost here is not accuracy but redundancy. An unrewarded indicator is informative precisely because it was not anybody's object; it testifies in the manner of a witness who does not know that there is to be a trial. The attempt to repair the damage by multiplying indicators misunderstands its nature, for each addition to the list converts another innocent witness into an interested party.
+
+It would be absurd to infer that nothing should be measured. Institutions that refuse all measurement do not thereby attain wisdom; more often they fall back upon the opinion of whoever is senior. The inference is rather that measurement and reward ought to be kept at some distance from each other, and that an organisation should possess a few indicators whose chief merit is that no one's salary depends upon them. The difficulty is that such indicators look, to a certain kind of reformer, like an opportunity that has been missed.
+? MAINIDEA
+Which of the following best expresses the central thesis of the passage?
+= Rewarding an indicator undermines its link with what it represents, even when nobody behaves dishonestly.
+- Rewarding an indicator encourages cheating, which even the most careful auditing cannot be expected to detect. ~ The author sets the cheating version aside in favour of one that would survive perfect honesty.
+- Indicators are misleading by nature, and institutions would do better to rely on experienced judgment. ~ The author says that refusing measurement leads back to the opinion of the most senior.
+- Indicators become reliable only when enough of them are combined to capture everything that we value. ~ Multiplying indicators is said to misunderstand the damage.
+> would survive in a world of perfect honesty
+! The author contrasts the familiar story of cheating with a deeper mechanism in which the link decays in good faith. The later paragraphs draw consequences from this mechanism.
+? DETAIL
+According to the passage, an indicator such as a test score originally tracks what we value because
+= it is sustained by various unlisted practices of which it is an incidental result.
+- it is selected by experts who have identified all the practices on which it depends. ~ "Nobody thought to list" these practices.
+- it is monitored closely enough to prevent those concerned from manipulating it. ~ Monitoring is not the source of the correlation.
+- it is itself one of the valued things that the institution was created to produce. ~ The score only accompanies the learning that is valued.
+> by courtesy of a multitude of motives and habits that nobody thought to list
+! The teacher attended to "a hundred things of which the score was a by-product". The correlation rests on these unnoticed habits.
+? INFER
+From the image of the witness who "does not know that there is to be a trial", it can be inferred that an indicator is most trustworthy when
+= those whose work it reflects have no stake in what it shows.
+- those whose work it reflects are kept unaware that they are being observed at all. ~ This takes the image too literally: the point is lack of interest in the outcome, not secrecy.
+- those who collect it have no opinion about the institution that they are examining. ~ The image concerns those who are measured, not those who collect.
+- those who interpret it compare it with the testimony of several further indicators. ~ Further indicators, once rewarded, become interested parties too.
+> converts another innocent witness into an interested party
+! The contrast is between an innocent witness and an interested one. An indicator informs because nobody was aiming at it, that is, because nobody gains or loses by it.
+? TONE
+The last sentence of the passage is best read as
+= a wry acknowledgement that the author's own remedy is unlikely to be left undisturbed.
+- a sincere tribute to reformers who find uses for information that others have neglected. ~ "A certain kind of reformer" is ironic.
+- a confession that the indicators recommended by the author would in fact be useless. ~ The author thinks that their merit lies in being unrewarded.
+- an angry accusation that reformers care about salaries more than about institutions. ~ The tone is dry, and no such motive is alleged.
+> like an opportunity that has been missed
+! An unrewarded indicator will tempt someone to attach a reward to it, and this would destroy its value. The author notes this with dry humour.
+? ARGUE
+Which of the following, if true, would most directly challenge the author's argument in the second paragraph?
+= In schools where honest teachers were rewarded for scores, independent signs of learning rose in step with the scores for decades.
+- In schools where teachers were rewarded for scores, a small number were found to have altered papers before they were marked. ~ This is the cheating version, which the author has set aside.
+- In schools where teachers were not rewarded for scores, learning differed greatly from one classroom to the next. ~ Variation without rewards does not test what rewards do.
+- In schools where teachers were rewarded for scores, many said that they disapproved of the policy and wished it to end. ~ Disapproval does not show whether the correlation decayed.
+> she need not falsify a single paper for the relation to decay
+! The author predicts that the link between score and learning weakens even among honest teachers. Long-lasting agreement between scores and independent signs of learning would contradict this prediction.
+
+@passage rc-moral-luck | philosophy | hard | The Driver Who Hit Nobody
+Two drivers glance at their telephones at the same instant on two similar streets. In the first street a child steps off the kerb; in the second nobody does. The law will treat the two men very differently, and so, if we are candid, shall we. The first has killed a child and will be spoken of accordingly for the rest of his life. The second will arrive home, perhaps a little ashamed, more probably not. Yet the only difference between them is one for which neither is responsible.
+
+The philosopher who finds this intolerable has a principle on his side, namely that people may be judged only for what is within their control. Apply it consistently, and the two drivers are equally guilty. The trouble is that consistency, once begun, is hard to halt. It was luck that placed a child in the first street; but it was luck, too, that the second man owned a telephone, that he had been raised to think such glances trivial, that his temper was distracted and not vigilant. Subtract from a person everything that he did not choose, and what remains to be judged grows smaller at each step until it is a point without dimensions.
+
+Some conclude that our practice of blame is confused from top to bottom. A more interesting response is to ask whether the two reactions have the same object. When we compare the drivers' recklessness, we are assessing a quality of will, and here the principle of control may be allowed its due. But the first driver's anguish is not a mistaken estimate of his recklessness. If he were to say, on learning about the second, "Then I am no worse than he, and may stop grieving," we should think that he had understood the theory and missed the fact. He is answerable to the child's parents in a way that the other is not, because it is he who has a relation to them.
+
+On this view responsibility is not a single quantity that luck illicitly increases. It is at least two things: what our conduct shows about us, and what our conduct has made of the world, which is then ours to acknowledge. The first may be equal where the second is not. That we want one verdict for both is a demand of tidiness, and it is not obvious that morality was designed by the tidy.
+? MAINIDEA
+Which of the following most accurately describes the author's conclusion?
+= The drivers may be equally reckless and yet differ in what they must answer for, because responsibility has more than one dimension.
+- The drivers are equally guilty and should be treated alike, because consistency requires us to judge people only for what lies within their control. ~ This is the principle whose consistent application the author finds self-defeating.
+- The drivers cannot properly be blamed at all, because every human act can be traced to circumstances that nobody chose. ~ "Some conclude" this; the author turns to "a more interesting response".
+- The first driver is the more reckless of the two, because his conduct in fact had the graver consequences for others. ~ The author allows that their recklessness may be equal.
+> The first may be equal where the second is not.
+! The final paragraph separates what conduct shows about us from what it has made of the world. The drivers may be equal in the first respect but not in the second.
+? DETAIL
+The author objects to the consistent application of the principle of control on the ground that it
+= progressively removes everything about a person that could be the subject of judgment.
+- contradicts the way in which courts have traditionally dealt with careless drivers. ~ The different treatment is noted, but it is not the ground of the objection.
+- requires us to know the upbringing and the temper of every person whom we might wish to judge. ~ The problem is not a lack of knowledge but the disappearance of what is judged.
+- fails to explain why the second driver ought to feel ashamed when he arrives home. ~ On the principle, he would be as guilty as the first.
+> it is a point without dimensions
+! If all that is unchosen is subtracted, the thing to be judged shrinks "at each step" until nothing with any extent remains.
+? INFER
+The author would most likely say that a driver who said "I am no worse than he, and may stop grieving" is
+= right about his recklessness but wrong about what his grief is a response to.
+- right about his recklessness and therefore right to conclude that he need not grieve. ~ The author says that he has "missed the fact".
+- wrong about his recklessness, since a death shows that he had been the more careless. ~ The author allows that the recklessness may be equal.
+- wrong about his recklessness, since nobody can compare himself with a stranger. ~ The author makes just such a comparison.
+> he had understood the theory and missed the fact
+! "Understood the theory" grants the equality of recklessness. "Missed the fact" means that grief answers to the child's death and to his relation to the parents.
+? TONE
+The remark that "it is not obvious that morality was designed by the tidy" serves to
+= suggest, with some irony, that a neat theory may fail to fit the matter it describes.
+- concede, with some regret, that no account of morality can ever be put into words. ~ The author has just put one into words.
+- complain that philosophers have too often been careless in constructing their moral theories. ~ The charge is an excess of tidiness, not carelessness.
+- argue that moral rules were laid down by people who did not value order at all. ~ This reads a dry joke as a historical claim.
+> That we want one verdict for both is a demand of tidiness
+! The wish for a single verdict comes from a liking for neatness. The author hints that morality is under no obligation to satisfy it.
+? ARGUE
+The author's distinction in the third paragraph depends most heavily on the assumption that
+= the grief of the person who caused a harm can be fitting without being a judgment on how badly he behaved.
+- the grief of the person who caused a harm is usually greater than that felt by the relatives of the victim. ~ No comparison of this kind is made or needed.
+- the recklessness of a person can be measured with precision when all the circumstances are known. ~ The view needs a distinction, not precise measurement.
+- the relatives of a victim are the only people who are entitled to decide who is to be blamed. ~ They are owed an answer; they are not made the sole judges.
+> the first driver's anguish is not a mistaken estimate of his recklessness
+! If grief were only an estimate of one's own fault, equal fault would call for equal grief, and the distinction would collapse. So it must be able to be fitting in its own right.
+
+@passage rc-memory-rebuild | psychology | hard | The Archive That Rewrites Itself
+The metaphor of memory as an archive has shown remarkable powers of survival. We speak of storing, filing and retrieving, and when recollection fails we suppose that the document has been mislaid or has crumbled. Laboratory work over several decades has made this picture very hard to sustain. Under certain conditions, a memory that is recalled appears to become briefly unstable and must be, as it were, set down again; and what is set down bears the marks of the occasion on which it was called up. Witnesses who are asked how fast the cars were going when they "smashed" recall higher speeds than those who are asked about cars that "hit", and some go on to report broken glass that was never there.
+
+Such findings are often presented as an indictment. If each act of remembering is an act of revision, then our most cherished recollections are the ones we have most thoroughly corrupted, and the vividness on which we rely as a warrant is evidence of nothing but frequent handling. The conclusion has a pleasing severity. It also takes for granted that the purpose of memory is to preserve the past, so that every departure from the original must be counted as damage.
+
+There is reason to doubt that assumption. Patients with severe amnesia often prove unable to imagine a future occasion in any detail; asked to describe a visit to a beach next summer, they produce scattered fragments. This suggests that recollection and anticipation draw on a common capacity, one that takes past experience apart so that it can be recombined. A system designed for this would have little use for sealed files. The pliability that embarrasses the witness may be the very property that allows the traveller to plan.
+
+It does not follow that error is thereby transformed into a virtue. A knife that is sharp enough to be useful will cut the hand that is careless with it, and nobody calls the wound a function of the knife. A courtroom asks memory to do something for which it was perhaps never fitted, and it should proceed with corresponding caution. But caution about the uses of an instrument is one thing, and contempt for the instrument is another. We should not call a loom defective because it makes a poor camera.
+? MAINIDEA
+The author's principal contention is that the malleability of memory
+= is a likely by-product of what memory is for, although it calls for caution where exact recall matters.
+- is a defect that evolution has failed to remove, although it does little harm in most of our daily affairs. ~ The author disputes the description of memory as defective.
+- has been exaggerated by laboratory studies, which place their subjects in highly artificial situations. ~ The author accepts the findings and questions their interpretation.
+- has now been shown to be beneficial, so that courts need no longer worry about the errors of witnesses. ~ "It does not follow that error is thereby transformed into a virtue."
+> The pliability that embarrasses the witness may be the very property that allows the traveller to plan.
+! The author accepts that memories are revised, questions the assumption that memory exists to preserve the past, and keeps the warning about courtrooms.
+? DETAIL
+According to the "indictment" described in the second paragraph, the vividness of a memory shows only that it has been
+= recalled many times.
+- formed under stress. ~ Stress is not mentioned.
+- accurately preserved. ~ The indictment denies that vividness warrants accuracy.
+- suggested by others. ~ Suggestion appears in the example of the cars, not in this point.
+> evidence of nothing but frequent handling
+! "Frequent handling" means repeated recall. On the severe view, vividness is a sign of this and not of accuracy.
+? INFER
+The case of the amnesic patients supports the author's view because it suggests that
+= remembering and imagining depend on the same underlying ability.
+- imagining the future is a more important ability than remembering the past. ~ The abilities are linked, not ranked.
+- people who remember well are generally unable to plan with much success. ~ The link described would suggest the contrary.
+- a damaged memory can still preserve the general outline of past events. ~ The case concerns the ability to imagine the future.
+> recollection and anticipation draw on a common capacity
+! Patients who have lost their memories also fail to imagine a future scene in detail. If both powers fail together, it is reasonable to think that they rest on one capacity.
+? TONE
+In saying that the conclusion of the critics "has a pleasing severity", the author implies that it
+= may owe some of its appeal to its harshness and not to its soundness.
+- is stern but correct and should be accepted by honest people. ~ The next sentence begins to undermine it.
+- is so extreme that nobody could be expected to take it seriously. ~ The author takes it seriously enough to answer it at length.
+- gives pleasure chiefly to those who dislike giving evidence in court. ~ No such people are mentioned.
+> It also takes for granted that the purpose of memory is to preserve the past
+! "Pleasing" is ironic. The author suggests that the conclusion attracts by its toughness and then exposes the assumption beneath it.
+? ARGUE
+The comparison of the loom and the camera is intended to support the claim that
+= an instrument should be judged by the purpose that it serves and not by one that we impose on it.
+- an instrument that serves two purposes will always perform one of them worse than the other. ~ The loom is not said to serve two purposes.
+- an instrument becomes reliable only when its user has been trained in handling it carefully. ~ This is closer to the image of the knife, and even there it is not the point.
+- an instrument that produces errors ought to be replaced by one that has been designed afresh for the task. ~ The author defends the instrument.
+> A courtroom asks memory to do something for which it was perhaps never fitted
+! A loom is for weaving, and it is no fault in it that it takes no photographs. Likewise, memory should not be called defective for failing as an exact record.
+
+@passage rc-gift-obligation | sociology | hard | No Free Gifts
+In polite societies a gift is described by what it is not. It is not payment, for no price is named; it is not a loan, for no date is fixed; and the giver who hints that a return would be welcome is thought to have spoiled the whole performance. Anthropologists have long observed that these denials are difficult to reconcile with conduct. Gifts are in fact returned, with a regularity that would do credit to a bank, and those who persistently fail to return them find that invitations cease.
+
+The cynic has his explanation ready. The gift is a bargain in fancy dress, and the talk of generosity is a veil that decency draws over calculation. But if this were all, one would expect the veil to be dropped among those who know each other well enough to be frank, whereas it is precisely between intimates that an exact and immediate return gives most offence. To answer a friend's present on the same afternoon with another of identical value is not to discharge an obligation gracefully. It is to announce that one does not wish to be under any, which is to say, that one does not wish to be a friend.
+
+What the cynic has missed is the work done by the interval. An exchange of goods for money is complete in an instant, and the parties may go their separate ways; that is its great convenience. A gift leaves something outstanding. For as long as the return is delayed, and its size uncertain, each party has a reason to go on having dealings with the other, and must meanwhile rely on nothing better than trust. The debt is not an embarrassing residue of the relationship. It is what the relationship is made of.
+
+If this is right, the fiction of the free gift is neither hypocrisy nor mere politeness. Everyone knows that a return is expected, and everyone knows that everyone knows; yet it matters that it should go unsaid, since to state the terms would be to make them enforceable, and an enforceable friendship is only a contract with refreshments. The same reasoning may explain why schemes for making kindness efficient, with points earned and points redeemed, so often extinguish the kindness that they were designed to encourage.
+? MAINIDEA
+The central argument of the passage is that the unspoken obligation to return gifts
+= creates and sustains social ties, and would lose this power if it were openly stated.
+- conceals self-interest, and would be more honest if both parties openly stated its terms. ~ This is close to the cynic's view, which the author rejects.
+- has been exaggerated by anthropologists, since most gifts are given without any expectation. ~ "Everyone knows that a return is expected."
+- is weaker among friends than among strangers, since friends trust one another to be fair. ~ The author does not rank its strength; delay matters most between intimates.
+> It is what the relationship is made of.
+! The author rejects the cynic's reading, explains how an open debt keeps people in contact and argues that stating the terms would destroy the effect.
+? DETAIL
+According to the passage, an immediate return of equal value between friends is offensive because it
+= signals a refusal to remain indebted to the other person.
+- suggests that the original present was of little value. ~ The return is of identical value, and the value is not belittled.
+- reveals that the friend had expected something in return. ~ The offence lies in what the returner announces.
+- shows that the return had been bought before the present arrived. ~ Nothing of this kind is mentioned.
+> It is to announce that one does not wish to be under any
+! To settle at once is to say that one will not be under an obligation, and hence "that one does not wish to be a friend".
+? INFER
+Which of the following can be inferred about purchases made with money?
+= Their convenience lies in leaving the buyer and the seller with no further claim on each other.
+- Their convenience lies in allowing people who distrust each other to become gradually better acquainted. ~ The parties "may go their separate ways".
+- They are less honest than gifts, since the seller hides the profit that he hopes to make. ~ The honesty of sales is not discussed.
+- They were unknown in the societies in which the exchange of gifts was first studied. ~ The passage makes no historical claim of this sort.
+> the parties may go their separate ways; that is its great convenience
+! A purchase is "complete in an instant". It leaves nothing outstanding, and this is what makes it convenient and unlike a gift.
+? TONE
+The phrase "a contract with refreshments" is used by the author to
+= ridicule the idea that friendship could survive having its obligations made enforceable.
+- recommend that business agreements should be made in a more friendly and hospitable atmosphere. ~ The phrase concerns friendship, not business.
+- admit that friendship is, when honestly examined, not very different from trade. ~ The author opposes this reading of the cynic.
+- criticise hosts who expect their guests to repay the cost of their hospitality. ~ The target is stated terms, not particular hosts.
+> to state the terms would be to make them enforceable
+! With enforceable terms, only the food and drink would distinguish friendship from a contract. The joke shows how much would have been lost.
+? ARGUE
+Which of the following, if true, would most strengthen the author's case against the cynic?
+= Close friends who begin to settle every favour at once tend to see much less of each other afterwards.
+- Close friends who are asked about it usually deny that they keep any account of favours given. ~ The cynic would say that the denial is part of the veil.
+- People who receive costly presents from strangers often suspect that something will be asked of them. ~ This fits the cynic's account.
+- People who earn points for acts of kindness soon learn which of the acts bring the most points. ~ This shows calculation within such schemes and does not touch the role of delay among friends.
+> For as long as the return is delayed, and its size uncertain, each party has a reason to go on having dealings with the other
+! If the open debt holds the relationship together, removing it should weaken the tie. The finding that prompt settlement is followed by less contact bears this out, and the cynic cannot easily explain it.
+
+@passage rc-model-explain | science | hard | Useful Falsehoods
+It is a commonplace that all scientific models are wrong and that some are useful. The remark is generally offered in a spirit of modesty, as though the wrongness were a regrettable shortfall which time and larger computers will reduce. But this gets the relation between the two adjectives backwards. A great many models are useful because of what they get wrong, and would be ruined by correction.
+
+Suppose that one wants to understand why traffic seizes up on a motorway where there has been no accident. A model may represent each car as a point that obeys two rules: speed up when there is room, and slow down when there is not. The drivers have no destinations, no tempers and no children in the back seat. When enough such points are placed on a ring, waves of standing traffic form of themselves and drift backwards against the flow. The lesson is not that drivers are points. It is that nothing about drivers beyond the two rules is needed to produce the jam. Add the tempers and the children, and the simulation will resemble the road more closely, while its power to show this will have vanished, for one will no longer know to which of its features the jam is due.
+
+There are, to be sure, tasks for which resemblance is the whole point. The engineer who must decide whether this bridge will bear that lorry has no interest in what is inessential to bridges in general; she wants the truth about one of them, with as many decimal places as can be had. The mistake is to suppose that explanation is prediction pursued with a smaller budget. The two differ in what they ask of a falsehood. For the predictor, an omission is a risk. For the one who seeks to explain, it is an experiment: leave the thing out and see whether the phenomenon survives.
+
+This has an uncomfortable corollary. If a model explains by leaving out what does not matter, then its success depends upon a prior judgment of what does not matter, and the model cannot by itself certify that judgment. That points on a ring form jams shows that the two rules suffice. It does not show that they are what is at work on the road to the airport. For that, one has to go and look, which is perhaps the reason why the modest remark about wrong models has been so popular with people who would prefer not to.
+? MAINIDEA
+Which of the following best states the main point of the passage?
+= Simplifying falsehoods can be what enables a model to explain, though the model cannot prove that they are harmless.
+- Simplifying falsehoods are tolerable only until larger computers allow us to construct more complete models. ~ This is the view that the first paragraph reverses.
+- Models that omit important facts may well explain a phenomenon but should never be used to guide practical decisions. ~ The author distinguishes tasks and lays down no such ban.
+- Models that predict accurately are of less scientific value than those that offer an explanation. ~ The two differ in purpose; neither is ranked above the other.
+> A great many models are useful because of what they get wrong
+! The passage argues that omission is what makes explanation possible and ends with the "corollary" that the model cannot certify its own omissions.
+? DETAIL
+The author claims that adding "the tempers and the children" to the traffic model would
+= make it harder to tell what is responsible for the jam.
+- prevent the waves of standing traffic from forming at all. ~ The jam would presumably still form; its cause would be obscured.
+- make the model resemble an actual road less closely. ~ It "will resemble the road more closely".
+- show that real drivers do not obey the two rules. ~ No such result is claimed.
+> one will no longer know to which of its features the jam is due
+! With more features in the model, resemblance grows, but the jam can no longer be traced to the two rules.
+? INFER
+It can be inferred that the author would regard a highly detailed simulation that forecasts jams accurately on one particular road as
+= valuable for its purpose, though not necessarily as an explanation of why jams occur.
+- valuable as an explanation, since accuracy on one road shows that its details are correct. ~ The author denies that prediction amounts to explanation.
+- worthless, since a model that includes inessential details cannot be of any practical use. ~ The engineer's need for detail is accepted.
+- suspicious, since accuracy can be obtained only by leaving out the behaviour of drivers. ~ The author associates accuracy with including more.
+> The mistake is to suppose that explanation is prediction pursued with a smaller budget.
+! Like the engineer's bridge model, the simulation answers a question about one case. Predictive success is real but is a different thing from explanation.
+? TONE
+The closing remark about "people who would prefer not to" is directed at those who
+= use the admission that models are wrong as an excuse for not checking them against the world.
+- refuse to use models at all because they have been told that all of them are wrong. ~ The target is people with whom the modest remark is popular.
+- prefer simple models to detailed ones because simple models are quicker and cheaper to construct. ~ The author has defended simple models.
+- believe that drivers on real roads behave exactly as the points in the model behave. ~ This is a possible error, but not the one mocked in this remark.
+> For that, one has to go and look
+! "Not to" means not to go and look. The author suggests that the modest slogan is convenient for people who wish to avoid observation.
+? ARGUE
+Which of the following observations would show that the two-rule model, although it forms jams, does not explain the jams on a particular road?
+= The jams there vanish when lane-changing is forbidden, although drivers go on speeding up and slowing down as before.
+- The jams there last longer on some days than on others, although the number of cars entering the road is the same. ~ Varying length does not show that some other cause is at work.
+- The drivers there report that they do not think of themselves as following any rules while they are driving. ~ The model does not require drivers to be aware of the rules.
+- The road there is straight and not circular, although cars enter and leave it at a more or less constant rate. ~ The ring is a convenience, and this alone does not show a different mechanism.
+> It does not show that they are what is at work on the road to the airport.
+! If the two rules continue to operate and yet the jams disappear when lane-changing stops, lane-changing and not the two rules is what produces those jams.
+
+@passage rc-invented-tradition | history | hard | The Antiquity of Last Tuesday
+Few discoveries give the historian more innocent pleasure than that of a venerable custom which turns out to have been devised within living memory. The ceremonial dress was designed by a textile manufacturer; the ancient oath was composed by a committee. A considerable literature now exists in this vein, and its effect upon the public has been curious. Readers have learned from it to ask of any tradition whether it is genuine, by which they mean whether it is old, and to regard a negative answer as an exposure.
+
+The question is less clear than it looks. Every tradition was new once, and those that we call authentic are for the most part inventions whose inventors have been forgotten. If recent manufacture is a disgrace, it is one that age removes only by destroying the evidence. Nor will it do to say that the older customs grew while the newer ones were made, for growth, when it is examined closely, resolves itself into a succession of people making things. What distinguishes the committee from the ancestors is chiefly that the committee kept minutes.
+
+It may be answered that the offence lies not in novelty but in the claim to antiquity; that a rite of 1890 which announces itself as a rite of 1890 deceives nobody. This is the stronger form of the charge, and in many instances it is just. Where a fabricated past has been used to establish who belongs to a territory and who is a guest in it, the date of the fabrication is a matter of more than scholarly interest, and one is grateful for the minutes. But to assert that a practice is ancient is frequently less like stating a date than like stating a rank. It tells the participants how the thing is to be treated: that it is not to be altered for the convenience of the moment, nor judged by whether they happen to be enjoying it.
+
+The debunker is therefore in the position of a man who interrupts a play to point out that the king is a grocer. He is quite right. He may even be performing a service, if someone in the audience was about to pay taxes to the grocer. If nobody was, it is possible to feel that he has not so much seen through the performance as failed to see it.
+? MAINIDEA
+The passage as a whole seeks to
+= qualify the practice of exposing recent traditions by asking when an exposure really matters.
+- defend recent traditions against historians who have mistaken their true age and origin. ~ The author accepts the historians' dates.
+- demonstrate that older customs are more authentic because they developed without any conscious design. ~ The second paragraph denies this contrast.
+- condemn all claims to antiquity as instruments used to exclude people from a territory. ~ This applies to some claims only; others state "a rank".
+> The question is less clear than it looks.
+! The author grants that exposure can be a service where the invented past does harm, but argues that in other cases it misses the point of the claim.
+? DETAIL
+According to the author, the chief difference between a committee that devises a custom and the ancestors who did so is that
+= the committee left a record of what it did.
+- the committee acted for its own convenience. ~ Convenience is mentioned in another connection.
+- the ancestors allowed the custom to grow by itself. ~ Growth "resolves itself into a succession of people making things".
+- the ancestors believed in the custom that they made. ~ Belief is not used to separate the two.
+> the committee kept minutes
+! The remark is witty but precise: both made something, and only one of them left the documentary evidence of having done so.
+? INFER
+By saying that a claim of antiquity may be "less like stating a date than like stating a rank", the author implies that such a claim
+= may be doing its proper work even if it is false as a matter of chronology.
+- may be true as a matter of chronology even if nobody is able to prove it. ~ The point does not concern proof of the date.
+- should be made only by those who hold a high position within the community. ~ "Rank" refers to the standing of the practice, not of the speaker.
+- should be accepted by historians, who have no means of testing it. ~ Historians can and do test such claims.
+> It tells the participants how the thing is to be treated
+! If the claim serves mainly to tell participants to treat a practice with respect, it may succeed at this whatever the true date is.
+? TONE
+The author's attitude towards the debunker in the final paragraph is best described as
+= conceding his accuracy while doubting, in many cases, his understanding.
+- admiring his courage while regretting that so few people listen to him. ~ The author does not present him as neglected.
+- resenting his interference while being unable to deny that it is useful. ~ Usefulness is limited to certain cases, and the tone is amused and not resentful.
+- disputing his facts while admitting that his intentions are honourable. ~ "He is quite right."
+> He is quite right.
+! He has the facts right and is sometimes useful, but where nobody was being misled he has "failed to see" the performance.
+? ARGUE
+In the analogy of the play, the member of the audience who was "about to pay taxes to the grocer" corresponds most closely to
+= a person who gives up a real claim because a fabricated past is used to justify it.
+- a person who takes part in a recent ceremony because it brings him pleasure. ~ Such a person is not harmed by the false date.
+- a historian who dates a custom wrongly because its records have been destroyed. ~ The figure is a victim of the illusion, not a mistaken investigator.
+- a manufacturer who makes money by designing dress for a supposedly ancient ceremony. ~ He would be on the side of the performance.
+> used to establish who belongs to a territory and who is a guest in it
+! To pay taxes to a stage king is to let a fiction have real consequences. The matching case is the one in which an invented past decides who belongs and who does not.
+
+@passage rc-discount-future | environment | hard | What We Owe to Strangers in Time
+To compare a cost paid now with a benefit received in a century, economists apply a discount rate. At three per cent a year, a million rupees' worth of damage a hundred years hence counts for only about fifty thousand today; at one per cent, for some three hundred and seventy thousand. The arithmetic is not in dispute. But since the case for an expensive climate policy may be overwhelming at the lower figure and feeble at the higher, a good deal of what passes for disagreement about the climate is disagreement about a number that seldom appears in the headlines.
+
+Three quite different considerations are apt to be packed into that number. The first is that our descendants may be richer than we are, so that an extra rupee will mean less to them. The second is that they may not exist. The third is that people simply prefer good things sooner. The first is a conjecture about economic growth, and is as reliable as other conjectures of its kind. The second justifies a small allowance, unless one takes a very dark view of our prospects. It is the third that ought to detain us, for it is commonly introduced as a fact of observation, and so it is: anyone may confirm it by offering a child one sweet now or two tomorrow.
+
+What is observed, however, is that each of us is impatient on his own behalf. If I spend today what would have kept me in comfort at eighty, the person whom I wrong, supposing that I wrong anybody, is myself, and there are limits to what others may say about it. To carry the same impatience over to the case in which I receive the benefit and somebody else, not yet born, is sent the bill, is not to extend an observation. It is to replace a trait of character with a principle of distribution, and to do so under cover of a percentage.
+
+It is sometimes replied that to refuse any such preference would oblige the present generation to impoverish itself for the sake of an endless procession of successors. This would be a serious objection if the only alternative to counting the unborn for less were to count nothing else. We do not generally suppose that because a stranger's pain is as real as our own we must give away our last coat. We conclude that there are limits to what can be asked of us, and we state them as limits. What we do not do, or not with an easy conscience, is to maintain that the stranger feels less.
+? MAINIDEA
+Which of the following best captures the author's main argument?
+= Impatience about one's own future does not justify giving less weight to the interests of future people.
+- Discount rates should be abandoned, since costs and benefits at different times can never be compared. ~ The author accepts some grounds for discounting.
+- Impatience is an irrational trait which people ought to overcome in the management of their own lives. ~ The author says that there are limits to what others may say about it.
+- Present generations are obliged to make any sacrifice that would improve the lives of their distant successors. ~ The last paragraph defends limits on what can be asked.
+> to replace a trait of character with a principle of distribution
+! The author separates three grounds for discounting and concentrates on the third, arguing that a personal preference for "sooner" cannot simply be carried over to other people.
+? DETAIL
+Which of the following does the author accept as a reason for some discounting?
+= There is a possibility that future generations will never come into being.
+- There is broad public support for spending money on present needs. ~ Public support is not mentioned.
+- There is no reliable method of calculating the damage a century from now. ~ "The arithmetic is not in dispute", and this is not offered as a ground.
+- There is clear evidence that all people prefer to have good things sooner. ~ The author accepts the observation but denies that it justifies discounting for others.
+> The second justifies a small allowance
+! The second consideration is that descendants "may not exist". The author says that it justifies a small allowance.
+? INFER
+The phrase "under cover of a percentage" implies that
+= a moral decision is being presented as though it were a technical matter.
+- the percentage has been calculated incorrectly by those who rely on it. ~ The arithmetic is accepted.
+- the public has been refused access to the figures that were used. ~ The number "seldom appears in the headlines", but no secrecy is alleged here.
+- a small percentage is chosen in order to make climate policy look cheap. ~ A small rate strengthens the case for an expensive policy.
+> a good deal of what passes for disagreement about the climate is disagreement about a number
+! A principle about who should bear costs is slipped in as part of a rate. Its ethical character is hidden by its technical form.
+? TONE
+In the final paragraph, the author responds to the objection by
+= granting that sacrifice has limits but denying that these must be expressed as discounting.
+- granting that the objection is sound but claiming that it is unlikely to arise in practice. ~ The author says that it "would be" serious only on a mistaken assumption.
+- denying that sacrifice has limits and appealing to our duty to help every stranger in need. ~ The author says that we need not give away our last coat.
+- denying that the objection is sincere and accusing its authors of protecting their wealth. ~ No motives are questioned.
+> we state them as limits
+! We may say openly that only so much can be asked of us. That is different from pretending that the other person's interests count for less.
+? ARGUE
+Which of the following, if accepted, would most seriously undermine the reasoning of the third paragraph?
+= A society is a single continuing person, so that its later generations stand to it as my old age stands to me.
+- A person who is impatient in small matters is generally found to be impatient in important ones as well. ~ Consistency within one person's life leaves the author's distinction intact.
+- A government that adopts a lower discount rate usually finds it harder to remain in office for a second term. ~ Political cost does not answer the moral argument.
+- A child who chooses one sweet now may do so because he does not trust the promise of two tomorrow. ~ This casts doubt on the observation, not on the step that the author criticises.
+> the person whom I wrong, supposing that I wrong anybody, is myself
+! The argument turns on the difference between imposing a cost on oneself and imposing it on others. If later generations are part of the same "self", that difference disappears.
+
+@passage rc-neutral-expert | politics | hard | The Temptation of the Expert
+Democracies are perennially tempted to hand their more intractable quarrels to experts. The temptation is respectable. Elected assemblies are ignorant of a great deal, are inclined to look no further than the next election, and are capable of deciding on the safety of a drug by the volume of the shouting. A central bank that sets interest rates, or an agency that licenses medicines, appears to have rescued at least a portion of public life from this condition.
+
+What makes such delegation tolerable is a distinction between ends and means. The people, through their representatives, decide what is wanted; the experts determine how it is to be had. In simple cases the distinction holds. Yet the more consequential the question, the less it seems willing to be divided. An authority that is instructed to keep prices stable must settle how quickly to do so, and since haste will cost some people their jobs, while delay will cost others their savings, the choice of a pace is a choice between them. It is made in the vocabulary of forecasts, and by persons of integrity who would be wounded by the suggestion that they were engaged in politics. That is exactly what makes it hard to contest.
+
+The populist's remedy is to dismiss the experts, and it has the merit of simplicity. But the ignorance of assemblies is not cured by pointing out that knowledge has interests. To discover that the pilot has views about the destination is not a reason to let the passengers fly the aeroplane. If the pretence of neutrality is an error, contempt for competence is the same error viewed from the other side, for both suppose that a judgment must be either purely technical or merely partisan, and that nothing which contains a value can also be informed.
+
+A more promising course is to require of experts not that they have no values, which is impossible, nor that they confess to them in general terms, which is cheap, but that they exhibit the points at which a different value would have led to a different recommendation. A committee might be obliged to report: if you mind unemployment more than we have assumed, do this instead. Such a report would be longer and less commanding than the present kind. It would return to the public not the decision, perhaps, but the knowledge that there had been one.
+? MAINIDEA
+The author's principal recommendation is that experts should
+= make visible where their advice depends on values so that the public can see what was chosen.
+- limit themselves to technical matters so that all questions of value are left to elected bodies. ~ The author argues that important questions cannot be divided in this way.
+- declare their political beliefs so that the public can decide which of them deserve its trust. ~ General confession is dismissed as "cheap".
+- be replaced by elected representatives so that every decision can be openly contested. ~ This is the populist's remedy, which is rejected.
+> exhibit the points at which a different value would have led to a different recommendation
+! The passage shows that ends and means are entangled in important questions, rejects dismissing the experts, and proposes reports that show how other values would change the advice.
+? DETAIL
+The example of an authority instructed to keep prices stable is used to show that
+= a decision about means can also settle who will bear the cost.
+- a decision about prices is best left to those who have no savings. ~ No such view is expressed.
+- experts usually prefer haste, although it costs some people their jobs. ~ The passage attributes no such preference to them.
+- assemblies give instructions that experts are unable to carry out. ~ The instruction can be carried out; the pace is what is contested.
+> the choice of a pace is a choice between them
+! Haste harms workers and delay harms savers. Choosing a speed looks technical but decides between the two groups.
+? INFER
+The author suggests that the integrity of the experts makes the problem worse because
+= they sincerely regard their choices as technical, and so the values within them go unnoticed.
+- they refuse to alter their recommendations even when new evidence has been presented to them. ~ Stubbornness is not alleged.
+- they are more easily deceived by politicians than people of less honourable character would be. ~ Politicians are not said to deceive them.
+- they are so widely trusted that assemblies no longer feel any need to give them instructions. ~ The authority in the example is given an instruction.
+> would be wounded by the suggestion that they were engaged in politics
+! People who honestly believe that they are neutral use neutral language, and others see no choice to dispute. "That is exactly what makes it hard to contest."
+? TONE
+The author's view of the populist's remedy is conveyed chiefly by
+= irony, as in the remark that it "has the merit of simplicity".
+- outrage at the damage that it has already done to public life. ~ No damage is described, and the tone is cool.
+- reluctant agreement, since it recognises that knowledge has interests. ~ The author accepts the premise but rejects the remedy.
+- careful neutrality, since the arguments on both sides are set out without comment. ~ The author comments sharply on both errors.
+> To discover that the pilot has views about the destination is not a reason to let the passengers fly the aeroplane.
+! "The merit of simplicity" is faint praise. The comparison with passengers flying the aeroplane then makes the remedy look absurd.
+? ARGUE
+Which of the following would present the most serious practical difficulty for the author's proposal?
+= The values that shape a recommendation are often so deeply built into expert methods that the experts cannot identify them.
+- The reports that contain alternative recommendations would take more time to write than those that are produced at present. ~ The author has already accepted that they would be longer.
+- The public is found to be more interested in some questions, such as medicines, than in others, such as interest rates. ~ Uneven interest does not prevent the reports from being made.
+- The members of expert committees sometimes disagree with one another about the most probable course of events. ~ Disagreement over forecasts does not prevent them from showing where values matter.
+> the points at which a different value would have led to a different recommendation
+! The proposal requires experts to show where values enter. If they cannot detect those points, they cannot report them, however willing they are.
+
+@passage rc-difficulty-art | literature | hard | In Defence of Resistance
+The charge that a modern poem is needlessly difficult is commonly met in one of two ways. Either it is said that the difficulty is only apparent and will yield to a good teacher and a few notes; or it is said that the age is difficult and that poetry must reflect it. The first defence treats obscurity as a locked door, the second as a mirror. Neither explains why anyone should wish to spend an evening with the thing.
+
+Consider what happens when a sentence gives no trouble. The eye passes through it to the information on the other side, and the words, having served, are forgotten. This is a virtue in a railway timetable. But a good deal of our experience is misdescribed by sentences of this kind, for the reason that it reaches us already labelled. We do not see the grief of a neighbour; we see a case of bereavement, and we know what to say. A difficult line may be one which declines to supply the label. We are detained among the words until we notice something that the label would have allowed us to pass over.
+
+On this account the difficulty is not a wrapping around the meaning, to be removed by the diligent and thrown away. The slowness is part of what is meant. It follows that a paraphrase, however exact, is not a cheaper version of the poem, in the sense in which a print may be a cheaper version of a painting. It is a report that something occurred, addressed to persons who were not there.
+
+The account has the further advantage that it allows us to complain. If difficulty were a mirror of the age, no degree of it could be excessive, since the age is always available as an excuse. If it was meant to detain us for the sake of something noticed, one may fairly ask whether there was anything to notice. There are poems that detain us as a jammed turnstile does, and it is no defence of them that a turnstile, too, resists. The critics who find all obscurity profound and those who find it all fraudulent have this in common, that neither has to read the particular poem in order to know what to think of it.
+? MAINIDEA
+According to the passage, difficulty in a poem is justified when it
+= slows readers so that they notice what a familiar description would let them miss.
+- reflects the confusion of the period in which the poem was written and first read. ~ This is the "mirror" defence, which the author rejects.
+- conceals a meaning which can be recovered by readers who are willing to work for it. ~ This is the "locked door"; the author denies that meaning lies behind the difficulty.
+- prevents readers from replacing the poem with a paraphrase that is easier to understand. ~ That paraphrase falls short is a consequence, not the justification.
+> We are detained among the words until we notice something that the label would have allowed us to pass over.
+! The author rejects two usual defences and proposes a third: difficulty withholds the ready-made label and so makes us notice.
+? DETAIL
+The author's objection to the two usual defences of difficulty is that they
+= fail to say why reading such a poem should be worth a reader's time.
+- fail to distinguish poems that are truly obscure from those that merely seem so. ~ The author makes this kind of distinction later, but it is not the objection stated here.
+- rely on teachers and notes that most readers of poetry do not have at hand. ~ Teachers appear in only one of the defences, and access to them is not the objection.
+- contradict each other and so cannot be held by the same critic at the same time. ~ No contradiction is alleged.
+> Neither explains why anyone should wish to spend an evening with the thing.
+! The last sentence of the first paragraph states a single objection to both defences: neither gives a reason for wanting to read the poem.
+? INFER
+The example of the neighbour's grief suggests that ready-made labels
+= allow us to respond correctly while failing to attend to what is before us.
+- prevent us from knowing what to say to people who have suffered a loss. ~ With the label, "we know what to say".
+- are used mainly by people who take no interest in the feelings of others. ~ The author says "we".
+- describe strong emotions less accurately than they describe ordinary events. ~ The contrast is between seeing and labelling, not between kinds of event.
+> we see a case of bereavement, and we know what to say
+! The label tells us how to behave, and because of this we do not look at the particular grief. The response is suitable, but the attention is missing.
+? TONE
+The comparison with a "jammed turnstile" shows that the author
+= is prepared to condemn difficulty that offers the reader nothing in return.
+- regards difficult poetry in general as an annoyance to be avoided. ~ Only some poems are condemned.
+- believes that the reader's own impatience is usually to blame. ~ Here the fault lies in the poem.
+- finds the mechanical character of modern life reflected in much of its poetry. ~ This would return to the "mirror" defence.
+> The account has the further advantage that it allows us to complain.
+! A jammed turnstile holds us up to no purpose. The author uses it for poems that resist without giving anything to notice.
+? ARGUE
+The author would consider which of the following to be the best evidence that a particular difficult poem had succeeded?
+= A reader who has struggled with it finds that a familiar situation no longer looks the same to her.
+- A reader who has struggled with it is able at last to state the whole of its meaning in a few clear sentences. ~ A paraphrase is only "a report that something occurred".
+- A reader who has struggled with it is proud of having finished what others had given up. ~ Pride in effort is not the noticing that justifies difficulty.
+- A reader who has struggled with it recognises in it the troubled spirit of her own times. ~ This belongs to the mirror defence.
+> one may fairly ask whether there was anything to notice
+! The test is whether the delay led to something being noticed. A changed perception of a familiar situation is exactly such a result.

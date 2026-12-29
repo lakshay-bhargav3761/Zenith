@@ -1,0 +1,119 @@
+{
+  "version": "2027.1",
+  "exam_year": 2027,
+  "source_note": "Section structure (VARC, DILR, QA) follows the official CAT notifications and examination instructions published by the conducting IIM. IIMs do not publish an official topic-wise syllabus; every chapter and subtopic below is an INFERRED classification built from recurring patterns in previous CAT papers. Update this file (new version string) when the CAT 2027 notification or bulletin is released.",
+  "official": {
+    "sections": [
+      {"code": "VARC", "name": "Verbal Ability and Reading Comprehension"},
+      {"code": "DILR", "name": "Data Interpretation and Logical Reasoning"},
+      {"code": "QA", "name": "Quantitative Ability"}
+    ],
+    "question_types": ["MCQ", "TITA (type in the answer)"],
+    "authority": "CAT notification / bulletin / candidate instructions for the relevant year"
+  },
+  "subjects": {
+    "QA": {
+      "ARITH": {
+        "name": "Arithmetic",
+        "subtopics": {
+          "PERCENT": ["Percentages", ["percent", "percentage", "increase by", "decrease by"]],
+          "PLD": ["Profit, Loss and Discount", ["profit", "loss", "discount", "marked price", "cost price", "selling price"]],
+          "INTEREST": ["Simple and Compound Interest", ["simple interest", "compound interest", "principal", "rate of interest", "compounded"]],
+          "RATIO": ["Ratio, Proportion and Variation", ["ratio", "proportion", "varies", "variation"]],
+          "MIXTURE": ["Mixtures and Alligations", ["mixture", "alligation", "solution", "concentration"]],
+          "AVERAGE": ["Averages", ["average", "mean", "weighted average"]],
+          "WORK": ["Time and Work", ["work", "pipes", "cistern", "efficiency", "days to complete"]],
+          "TSD": ["Time, Speed and Distance", ["speed", "distance", "train", "boat", "stream", "km/h", "race"]]
+        }
+      },
+      "ALG": {
+        "name": "Algebra",
+        "subtopics": {
+          "LINEAR": ["Linear Equations", ["linear equation", "simultaneous", "system of equations"]],
+          "QUAD": ["Quadratic Equations", ["quadratic", "roots", "discriminant"]],
+          "INEQ": ["Inequalities and Modulus", ["inequality", "modulus", "absolute value", "maximum value", "minimum value"]],
+          "FUNC": ["Functions and Graphs", ["function", "f(x)", "graph", "domain", "range"]],
+          "LOG": ["Logarithms", ["log", "logarithm"]],
+          "PROG": ["Progressions and Series", ["arithmetic progression", "geometric progression", "series", "nth term", "sum of terms"]],
+          "INDICES": ["Surds and Indices", ["surd", "indices", "exponent", "power"]]
+        }
+      },
+      "GEOM": {
+        "name": "Geometry and Mensuration",
+        "subtopics": {
+          "LINES": ["Lines and Angles", ["parallel lines", "angle", "transversal"]],
+          "TRI": ["Triangles", ["triangle", "similar", "congruent", "pythagoras", "median", "altitude"]],
+          "CIRCLE": ["Circles", ["circle", "chord", "tangent", "radius", "arc"]],
+          "POLY": ["Polygons and Quadrilaterals", ["polygon", "quadrilateral", "rectangle", "square", "trapezium", "rhombus", "hexagon"]],
+          "COORD": ["Coordinate Geometry", ["coordinate", "slope", "x-axis", "y-axis", "line passing"]],
+          "MENS": ["Mensuration (2D and 3D)", ["area", "volume", "surface area", "cylinder", "cone", "sphere", "cube"]],
+          "TRIG": ["Trigonometry and Heights", ["sin", "cos", "tan", "elevation", "depression"]]
+        }
+      },
+      "NUM": {
+        "name": "Number Systems",
+        "subtopics": {
+          "DIVIS": ["Divisibility and Remainders", ["divisible", "remainder", "divided by"]],
+          "HCFLCM": ["HCF and LCM", ["hcf", "lcm", "gcd", "highest common factor", "least common multiple"]],
+          "FACTORS": ["Factors and Primes", ["factor", "prime", "divisor"]],
+          "DIGITS": ["Digits and Unit Places", ["digit", "unit place", "last digit", "trailing zeros"]],
+          "BASES": ["Number Bases", ["base", "binary", "decimal system"]],
+          "PROPS": ["Number Properties", ["integer", "natural number", "even", "odd", "consecutive"]]
+        }
+      },
+      "MODERN": {
+        "name": "Modern Mathematics",
+        "subtopics": {
+          "PNC": ["Permutations and Combinations", ["arrange", "permutation", "combination", "ways", "select"]],
+          "PROB": ["Probability", ["probability", "chance", "dice", "coin", "random"]],
+          "SETS": ["Set Theory and Venn Diagrams", ["set", "venn", "union", "intersection"]]
+        }
+      }
+    },
+    "DILR": {
+      "DI": {
+        "name": "Data Interpretation",
+        "subtopics": {
+          "TABLES": ["Tables", ["table", "row", "column"]],
+          "CHARTS": ["Bar and Line Charts", ["bar chart", "line graph", "chart"]],
+          "PIE": ["Pie Charts", ["pie chart", "sector"]],
+          "CASELET": ["Caselets and Mixed Data", ["caselet", "data", "information"]]
+        }
+      },
+      "LR": {
+        "name": "Logical Reasoning",
+        "subtopics": {
+          "ARRANGE": ["Arrangements (Linear and Circular)", ["seated", "arrangement", "row", "circular table", "facing"]],
+          "SCHED": ["Scheduling and Timelines", ["schedule", "slot", "day of the week", "meeting"]],
+          "GAMES": ["Games and Tournaments", ["tournament", "match", "points", "league", "knockout"]],
+          "SELECT": ["Selection, Grouping and Distribution", ["team", "selected", "group", "distribution", "assigned"]],
+          "ROUTES": ["Networks and Routes", ["route", "network", "path", "city", "road"]],
+          "QUANTLR": ["Quantitative Reasoning Puzzles", ["score", "votes", "marks", "puzzle"]],
+          "VENN": ["Venn and Set-based Reasoning", ["venn", "both", "neither"]]
+        }
+      }
+    },
+    "VARC": {
+      "RC": {
+        "name": "Reading Comprehension",
+        "subtopics": {
+          "MAINIDEA": ["Main Idea and Primary Purpose", ["main idea", "primary purpose", "central theme", "best title"]],
+          "INFER": ["Inference", ["infer", "implies", "suggests", "can be concluded"]],
+          "DETAIL": ["Specific Detail", ["according to the passage", "stated", "mentioned"]],
+          "TONE": ["Tone and Attitude", ["tone", "attitude", "author's view"]],
+          "ARGUE": ["Strengthen, Weaken and Assumptions", ["strengthen", "weaken", "assumption", "undermine"]]
+        }
+      },
+      "VA": {
+        "name": "Verbal Ability",
+        "subtopics": {
+          "PARAJUMBLE": ["Para Jumbles", ["para jumble", "sequence", "order of sentences", "coherent paragraph"]],
+          "SUMMARY": ["Para Summary", ["summary", "summarises", "gist"]],
+          "ODDOUT": ["Odd Sentence Out", ["odd one out", "does not fit", "odd sentence"]],
+          "PLACEMENT": ["Sentence Placement", ["blank", "placed", "insertion", "where it best fits"]],
+          "COMPLETION": ["Para Completion", ["completes the paragraph", "last sentence", "conclude the paragraph", "para completion"]]
+        }
+      }
+    }
+  }
+}

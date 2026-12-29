@@ -1,0 +1,16 @@
+.env
+*.env.local
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/.venv/
+backend/*.db
+backend/storage/
+backend/qdrant_data/
+ml/artifacts/
+backups/
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+.DS_Store
+.claude/settings.local.json

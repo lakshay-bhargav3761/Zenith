@@ -1,0 +1,404 @@
+@place sp-bakery | economics | easy
+1 The baker on our street sells out of bread by nine each morning.
+* She could easily bake more, since her ovens are cold by ten.
+1 When I asked why she did not, she laughed.
+1 A shelf that is empty by nine, she said, tells people that the bread is good.
+1 A shelf that is full at noon tells them something else.
+^ She could easily bake more
+! "She" needs the baker of the first sentence. "Why she did not" in the next sentence means "why she did not bake more", so the sentence must stand just before it.
+@place sp-stars | science | easy
+1 On a clear night we can see stars whose light set out long ago.
+1 Some of that light has been travelling for thousands of years.
+* In that time, a star may have changed or even died.
+1 We would not know, for the news has not reached us yet.
+1 To look at the sky is therefore to look into the past.
+^ In that time
+! "In that time" refers to the thousands of years of travel. "We would not know" then refers to the change or death of the star.
+@place sp-first-aid | psychology | easy
+1 A child falls in the park and looks up at her mother.
+1 She has not yet decided whether to cry.
+1 If the mother gasps, the tears come at once.
+* If the mother smiles calmly, the child often gets up and plays on.
+1 Children learn what an event means by watching the faces around them.
+^ If the mother smiles calmly
+! The sentence is the second half of a contrast with "If the mother gasps". The last sentence explains both reactions, so it must come after the pair.
+@place sp-village-well | sociology | easy
+1 Engineers once put taps in every house of a village so that women need not walk to the well.
+1 The women thanked them, and for some weeks used the taps.
+1 Then many of them began to walk to the well again.
+1 The engineers were puzzled and asked whether the water was bad.
+* The water was fine, the women said, but the well was where they met their friends.
+^ The water was fine, the women said
+! This is the answer to the engineers' question about the water, so it can come only after that question.
+@place sp-old-road | history | easy
+1 Many modern roads follow paths that are much older than they are.
+* The first of these paths were made by animals looking for water.
+1 Hunters followed the animals, and traders followed the hunters.
+1 When engineers came to build roads, they found that the easiest route had already been chosen.
+1 A driver on a smooth highway may be following a herd of deer.
+^ The first of these paths
+! "These paths" refers to the older paths of the first sentence. "The animals" in the next sentence needs the animals to have been mentioned.
+@place sp-river-colour | environment | easy
+1 A river that runs clear is not always a healthy one.
+1 Some rivers are naturally brown because they carry fine soil from the hills.
+* When a dam stops this soil, the water below it turns clear.
+1 Visitors admire the view, but farmers downstream lose the soil that fed their fields.
+1 Clear water, in such a case, is a sign that something is missing.
+^ When a dam stops this soil
+! "This soil" is the fine soil from the hills. The next sentence describes the results of the clear water and the lost soil, so the dam must be mentioned first.
+
+@place sp-tool-shape | science | medium
+1 It is often said that a craftsman shapes his tools.
+1 Over a lifetime the opposite is nearly as true.
+* The potter's thumb broadens, and the violinist's neck acquires its permanent mark.
+1 Less visibly, the brain gives more of its surface to the fingers that are most in use.
+1 A trade, practised long enough, is something that happens to a person as well as something that he does.
+^ The potter's thumb broadens
+! These are visible examples of tools shaping their user, so they follow "the opposite is nearly as true". "Less visibly" then moves from marks that can be seen to those that cannot.
+@place sp-census | politics | medium
+1 A census is supposed to count people as they are.
+1 To do so, it must offer them a list of boxes.
+1 People who had never thought of themselves as belonging to a group find that they must tick one.
+* After several such counts, the groups on the form have acquired leaders, newspapers and demands.
+1 What began as a description has become a constitution of sorts.
+^ After several such counts
+! "Such counts" follows the account of ticking boxes. The final sentence sums up a change from description to something with real force, and this needs the leaders and demands to have appeared.
+@place sp-apology-company | economics | medium
+1 Companies that make a mistake are usually advised by their lawyers to say nothing.
+* An admission, the lawyers point out, may be used in court.
+1 The advice overlooks what silence costs.
+1 Customers who receive a prompt apology complain less and sue less often than those who are left to guess.
+1 The careful company may thus bring about the very trial that it hoped to avoid.
+^ An admission, the lawyers point out
+! The sentence gives the reason for the advice in the first sentence. "The advice overlooks what silence costs" then starts the reply, so the reason must come before it.
+@place sp-ghost-writer | literature | medium
+1 Readers feel deceived when they learn that a politician did not write his own memoirs.
+1 They seldom feel so about his speeches.
+1 The difference is instructive.
+1 A speech is understood to be a performance, in which it matters only that the speaker stands behind the words.
+* A memoir claims to be a confession, and nobody can confess on behalf of another.
+^ A memoir claims to be a confession
+! The pair "a speech is ... a memoir claims to be ..." explains "the difference". The half about speeches comes first, and the half about memoirs completes the explanation.
+@place sp-boredom | psychology | medium
+1 Boredom has a bad name, and parents hurry to cure it.
+1 The cure is generally a screen.
+1 Yet the bored mind is not an empty one.
+* Left alone, it begins to wander, and in wandering it joins things that attention had kept apart.
+1 A child who is never bored may be missing more than an hour of tedium.
+^ Left alone, it begins to wander
+! "It" is the bored mind, which the sentence shows not to be empty. The final sentence relies on this benefit when it speaks of what the child is missing.
+@place sp-invasive | environment | medium
+1 A plant is called invasive when it spreads quickly in a place where it did not evolve.
+1 The label sounds like a scientific finding, but part of it is a verdict.
+* Wheat fits the description in most of the countries where it is grown, and nobody calls it an invader.
+1 We reserve the word for newcomers that we did not ask for.
+1 This does not make the damage they do imaginary, but it should make us careful about the metaphor.
+^ Wheat fits the description
+! Wheat is evidence that the label is partly "a verdict". The next sentence draws the general rule from this example, so the example must come first.
+
+@place sp-hard-promise | philosophy | hard
+1 It is sometimes argued that a promise binds us because breaking it would do harm.
+1 But we feel bound by promises made to the dying, whom no breach can harm.
+* Nor will it do to say that such a breach would weaken the general practice of promising, since we suppose that nobody else will know of it.
+1 What remains is the uncomfortable thought that the promise binds simply because it was made.
+1 Uncomfortable or not, it is what the person who promises appears to believe.
+^ such a breach
+! "Such a breach" is the breach of a promise to the dying. "Nor will it do" rejects a second explanation after the first has failed, and "what remains" can follow only when both have been removed.
+@place sp-hard-crowd | sociology | hard
+1 The crowd has long served respectable writers as an image of unreason.
+1 In it, we are told, the individual sheds his judgment and acquires that of the beast.
+1 Those who have studied actual riots report something less convenient.
+* The windows broken tend to belong to particular shops, and those next door are left untouched.
+1 A mob that discriminates so nicely may be criminal, but it can hardly be described as having lost its mind.
+^ The windows broken tend to belong to particular shops
+! The sentence supplies the "something less convenient" that was reported. "Discriminates so nicely" in the last sentence refers to the choice of some shops and not others.
+@place sp-hard-debt | economics | hard
+1 The household is a favourite model for those who lecture governments on debt.
+* It is a misleading one, for a household's spending is not the source of its own income.
+1 When a government cuts its spending in a slump, some of what it saves disappears from the wages on which it levies tax.
+1 The parallel would hold for a family whose members were employed entirely by one another.
+1 Such a family would be unwise to grow rich by dismissing the cook.
+^ It is a misleading one
+! "It" and "one" refer to the household as a model. The following sentence shows how a government's spending does feed its own income, and thus develops the objection stated here.
+@place sp-hard-translation | literature | hard
+1 A translator of verse who keeps the rhyme must generally surrender the sense, and one who keeps the sense will lose the rhyme.
+1 The dilemma is real, but it is often described as though the original poet had been spared it.
+1 He, too, wanted a word that his rhyme refused him, and took another.
+* What the critic admires as his meaning may therefore have been suggested to him by a sound.
+1 To follow the sense faithfully, on this view, may be to follow the shadow of a rhyme.
+^ therefore
+! "His meaning" and "suggested to him by a sound" depend on the poet's having taken another word for the sake of rhyme. "On this view" in the last sentence refers to the conclusion stated here.
+@place sp-hard-extinct | environment | hard
+1 There is something peculiar in our grief for a species that has vanished.
+1 No individual animal need have suffered more than animals ordinarily do.
+1 Each may have died in its time, merely without leaving another.
+* What has been lost is not a creature but a way of being one.
+1 Our language, accustomed to mourning somebody, has no very good word for the loss of a kind.
+^ What has been lost is not a creature
+! The two sentences about individual animals show where the loss does not lie. This sentence says where it does lie, and the final one comments on the difficulty of naming such a loss.
+@place sp-hard-proof | science | hard
+1 Mathematicians have on occasion accepted a proof that no human being has read in full, the cases having been checked by a machine.
+1 Some regard this as a scandal, on the ground that a proof should convince a mind.
+* Others remark that long proofs written by human beings have been accepted on trust for generations.
+1 Few of those who cite them have worked through every line, and fewer still would admit to it.
+1 The machine has perhaps not lowered the standard so much as disclosed what it was.
+^ Others remark
+! "Others" answers "some". "Those who cite them" in the next sentence refers to the long proofs written by human beings, which are first mentioned here.
+
+@complete pc-umbrella | economics | easy
+A shopkeeper noticed that he sold more umbrellas when he placed them by the door. On dry days they stayed in a corner at the back, and nobody asked for them. On wet days he moved them to the front, and people picked them up as they came in. The umbrellas and the price were the same in both places.
+= What had changed was how easily people were reminded that they needed one.
+- What had changed was the quality of the umbrellas that he had lately ordered. ~ The umbrellas were the same.
+- People should always carry an umbrella, even when the sky is clear. ~ This gives advice to the public and leaves the shopkeeper's observation unfinished.
+- He therefore decided to stop selling umbrellas in his shop altogether. ~ This does not follow from selling more of them.
+! The passage rules out a difference in the goods or the price and stresses the place. The last sentence must say what the change of place achieved.
+@complete pc-map-app | psychology | easy
+When we learn a new road, we notice a red gate, a tall tree or the smell of a bakery. These small things stay in the mind and guide us the next time. A person who only follows a voice from a phone has no reason to notice them. He arrives on time.
+= But he may not be able to find the way again without the phone.
+- But he will certainly be late if the bakery happens to be closed. ~ The bakery is a landmark and has nothing to do with being late.
+- So phones should be made with louder voices for use on busy roads. ~ The volume of the voice is not the issue.
+- So trees and gates should be painted red to help people who drive. ~ The passage is about noticing, not about painting landmarks.
+! The passage contrasts learning a road by its landmarks with following a voice. "He arrives on time" admits one advantage, and the ending gives the cost.
+@complete pc-school-garden | environment | easy
+A school gave each class a small piece of ground on which to grow vegetables. In the first year, many of the plants died because nobody watered them in the holidays. The teachers thought of ending the project. Then one class drew up a list, and each family took a turn to water the plants for two days.
+= That year, the vegetables lived, and the families came to know one another.
+- That year, the teachers told the class to give up its piece of ground. ~ This ignores the solution that the class has just found.
+- Vegetables contain many of the vitamins that growing children need. ~ This is a fact about food and does not complete the story.
+- Holidays are important because they give children a chance to rest. ~ This has no link with the plan for watering.
+! The list of families solves the problem that killed the plants in the first year. The natural ending is the result of the plan.
+@complete pc-old-photo | history | easy
+People in very old photographs rarely smile. We may think that they were unhappy, or that life was harder then. The real reasons are simpler. Early cameras needed the sitter to keep still for a long time, and a smile is hard to hold.
+= We should be slow to judge the feelings of the past by its pictures.
+- We should be glad that nobody has to be photographed any more. ~ People are photographed now more than ever, and the passage does not say otherwise.
+- Their lives were clearly much sadder than the lives we lead now. ~ This is the mistake that the passage corrects.
+- Their cameras were better than ours, since the pictures still exist. ~ The quality of cameras is not being compared.
+! The passage replaces a guess about unhappiness with a practical reason. The lesson is that such pictures are weak evidence of how people felt.
+@complete pc-coach | sociology | easy
+A coach gave her team one rule: after each game, every player had to thank someone for something small. At first the players found it silly. They thanked each other for a drink of water or a loud cheer. After a month, something odd had happened. Players began to do more small things for each other during the game.
+= They had learned to notice help, and so they had begun to offer it.
+- They had learned that water should be drunk only when the game is over. ~ The water is only an example of something small.
+- They had grown so tired of the rule that they refused to play. ~ This contradicts the change that has just been described.
+- They had been told by the coach to do so before every single game. ~ The coach's rule was about giving thanks, and the change was "odd" because nobody had ordered it.
+! The last sentence should explain the odd change. Giving thanks made the players notice small acts of help, and this led them to help more.
+@complete pc-slow-lift | psychology | easy
+Guests at a hotel complained that the lift was slow. A new lift would have cost a great deal of money. The manager put a large mirror on the wall beside it. The lift was no faster than before, but the complaints stopped.
+= The guests had not really minded the wait so much as having nothing to do.
+- The guests had really wanted a hotel that had fewer floors and wider stairs. ~ Nothing suggests this, and the mirror would not have satisfied it.
+- The manager had been wrong to think that a new lift would cost money. ~ The cost is stated as a fact.
+- The mirror had made the lift go faster than the guests had expected. ~ The passage says that the speed did not change.
+! The wait was the same, yet the guests were satisfied once they had something to look at. This shows what had really troubled them.
+
+@complete pc-expert-forecast | politics | medium
+Forecasters who appear often on television are, on average, slightly less accurate than those who are seldom invited. This need not mean that fame damages judgment. A producer who has five minutes to fill prefers a guest who says that the government will fall by June to one who says that it depends on three things.
+= The screen does not make bold forecasters worse; it finds them and leaves the careful ones at home.
+- The producer should allow each guest more time, since forecasts improve when they are explained at length. ~ Longer explanations are not said to improve accuracy.
+- The government, for its part, is likely to survive beyond June if forecasters agree that it will fall. ~ The government is only an example.
+- The careful guest is therefore more likely to be famous, though he may wait longer for his invitation. ~ This reverses what the passage says about invitations.
+! The passage denies that fame is the cause and describes how guests are chosen. The conclusion must be that the lower accuracy is a result of selection.
+@complete pc-recipe | literature | medium
+A recipe written two hundred years ago tells the cook to add butter "as you see fit" and to bake the dish "until it is done". Modern readers find this useless. But the author was not being careless. She was writing for people who had stood in a kitchen since childhood and needed only to be reminded.
+= The gaps in the recipe are a portrait of the reader whom she had in mind.
+- The gaps in the recipe show that cooking was a simpler matter in those days. ~ They show what the readers knew, not that cooking was simple.
+- Modern recipes would be improved if they left more to the judgment of the cook. ~ The passage explains the old style and does not recommend it to modern readers.
+- Modern readers ought to spend more time in the kitchen when they are young. ~ This gives advice where the passage is explaining a text.
+! What the author leaves out is what her readers already knew. So the omissions tell us about those readers.
+@complete pc-noise-city | environment | medium
+Birds in some cities sing at a higher pitch than their relatives in the forest, and so make themselves heard above the low rumble of traffic. This is sometimes reported as a cheerful story of adaptation. Yet females in the forest seem to prefer the lower songs, which are a sign of a large and healthy male. The city bird must choose between being heard and being admired.
+= Adaptation, in other words, may be less a triumph than a compromise.
+- Adaptation, in other words, allows city birds to enjoy the best of both worlds. ~ The passage stresses that the bird must choose between two goods.
+- Traffic, in other words, is slowly growing quieter in most of the large cities. ~ No change in the traffic is reported.
+- Forest birds, in other words, would do well to learn the songs of the city. ~ In the forest, lower songs are preferred.
+! "Yet" turns the cheerful story round, and the last sentence describes a trade-off. The conclusion should restate this in general terms.
+@complete pc-handwriting | science | medium
+Students who take notes on a keyboard write down more of a lecture than those who use a pen. In several studies, however, they understood less of it when they were tested. The likely reason is not that keyboards are harmful. A person who types quickly can record a sentence without having to think about it, whereas a slow writer must decide what to leave out.
+= It is the deciding, and not the ink, that does the student good.
+- It is the lecture, and not the student, that ought to be made shorter. ~ The length of the lecture is not at issue.
+- It is the speed of the pen that allows more sentences to be recorded. ~ The keyboard records more, and the pen is the slower tool.
+- It is the test, and not the notes, that should be blamed for the result. ~ The passage accepts the result and explains it.
+! The passage says that the slow writer gains by having to decide what to leave out. The ending should credit this decision and not the pen or the keyboard.
+@complete pc-monument | history | medium
+A town that puts up a statue believes that it is fixing a memory in stone. A generation later, people arrange to meet beneath the statue without being able to say whom it represents. The birds know as much about him as the citizens do. It is only when somebody proposes to remove the statue that the letters begin to arrive, and that everyone remembers who he was.
+= Nothing revives a monument so well as a threat to take it away.
+- Nothing damages a monument so much as the habits of the local birds. ~ The birds are a joke about the citizens' ignorance.
+- Nothing pleases a town so much as a new place at which to meet. ~ Meeting there is a sign that the statue is not noticed.
+- Nothing preserves a memory so well as a figure that is cut in stone. ~ This is the belief that the passage shows to be mistaken.
+! The statue is forgotten until its removal is proposed, and then the memory returns. The last sentence states this as a general truth.
+@complete pc-praise | sociology | medium
+In a study of offices, workers who were paid a small bonus for each useful suggestion made more suggestions in the first month. Then the numbers fell, and when the bonus was withdrawn, fewer were made than before the scheme began. The money had not simply stopped working. It had changed what a suggestion was: no longer a favour to one's colleagues, it had become a service with a price.
+= Once the price had fallen to nothing, the service was withdrawn.
+- Once the price had been raised, the colleagues became generous again. ~ The bonus was withdrawn, not raised.
+- Once the scheme was over, the offices were glad of the peace and quiet. ~ This ignores the explanation that has just been given.
+- Once the first month had passed, the suggestions became more useful. ~ The passage reports numbers and says nothing of an improvement in quality.
+! A suggestion has turned from a favour into something that is sold. The ending completes the logic: when nothing is paid, nothing is supplied.
+
+@complete pc-hard-translation-law | politics | hard
+A treaty drawn up in two languages is commonly declared to be equally authentic in both. The clause is meant to prevent either party from claiming that the other's text is a mere translation. Its effect, when the two versions are found to differ, is that the parties have agreed to two different things and are bound by each of them. Diplomats are less embarrassed by this than one might expect.
+= An agreement that says slightly different things to each side is sometimes the only one that both would have signed.
+- An agreement that says slightly different things to each side is one that no competent diplomat would ever have signed. ~ This contradicts the remark that diplomats are not much embarrassed.
+- A treaty drawn up in one language, and then translated, would have been more acceptable to both of the parties. ~ The clause exists because neither party would accept this.
+- A court that is asked to compare the versions will usually prefer the one that was composed before the other. ~ The versions are equally authentic, and no court is under discussion.
+! The last sentence has to explain why diplomats are not embarrassed. The answer is that the difference may be what made agreement possible.
+@complete pc-hard-originality | literature | hard
+We praise a writer for having found a voice of her own, as though it had been lying somewhere waiting for her. The early drafts tell another story. They are full of other people: a rhythm borrowed here, a trick of irony there, whole pages in which an admired predecessor seems to be holding the pen. What changes over the years is not that these guests depart.
+= It is that they become too numerous, and too well acquainted, for any one of them to be recognised.
+- It is that she learns at last to write without having read anybody whose manner might influence her. ~ This would mean that the guests had departed.
+- It is that readers grow less willing to praise a writer whose early drafts have been made public. ~ The change concerns her writing, not the attitude of readers.
+- It is that she comes to prefer the predecessor whom she admired when she was at her youngest. ~ This would give her one recognisable model and not a voice of her own.
+! The passage denies that the voice comes from removing influences. The completion must keep the "guests" and still explain why the voice appears to be her own.
+@complete pc-hard-statistics | science | hard
+A treatment that lengthens life by a year on average may do so by giving every patient a year, or by giving ten years to one in ten and nothing to the rest. The average is the same, and so are the headlines. To the patient who must decide whether to endure the treatment, the two cases are as different as a wage and a lottery ticket.
+= The average is not a false answer to her question; it is a true answer to a question that she did not ask.
+- The average is a false answer to her question, and a doctor who quotes it has failed to understand the figures. ~ The average is correct; the trouble is what it leaves out.
+- The average is the only honest answer to her question, since nobody can tell which of the cases is the real one. ~ The two cases can be told apart by looking at how the results are spread.
+- The average is of interest to her only if she is known to be the one patient in ten who will benefit greatly. ~ In that case the average would be of no use to her at all.
+! The passage shows that a correct average hides a difference that matters to the individual. The ending must keep the figure true while denying that it settles her decision.
+@complete pc-hard-tolerance | philosophy | hard
+Tolerance is generally recommended as a form of kindness, but the word has a colder history. One tolerates a draught, a bad smell or a troublesome neighbour. To be tolerated is to have been weighed, found wanting and, for the present, let alone. It is not surprising that groups who once petitioned for tolerance should come to resent it when it is granted.
+= They have been given permission to exist by those who, they now reflect, had no authority to refuse it.
+- They have been given the kindness for which they asked, and cannot reasonably expect anything further. ~ This denies the resentment that has to be explained.
+- They have been taught to dislike draughts and bad smells as much as their neighbours have always done. ~ The examples show the meaning of the word and are not to be taken literally.
+- They have been treated with indifference, which every group in a modern society must learn to accept. ~ The passage describes a judgment that has been passed, not indifference.
+! The completion must explain the resentment. To be "let alone" after being judged implies that somebody had the right to judge, and this is what they now reject.
+@complete pc-hard-innovation | economics | hard
+When electric motors first replaced steam engines, the factories that bought them saw little improvement for many years. The owners had put the new motor where the old engine had stood, and drove the same shafts and belts with it. The gain came only when a later generation of managers saw that small motors could be placed at each machine, and that the building no longer had to be arranged around a single source of power.
+= What had held back the new technology was the floor plan of the old one.
+- What had held back the new technology was the poor quality of the first motors to be sold. ~ The passage blames the arrangement and not the motors.
+- What the owners had needed was a larger steam engine and a building with stronger shafts. ~ This would keep the arrangement that prevented the gain.
+- What the managers had shown was that steam was suitable for small machines after all. ~ They showed what small electric motors could do.
+! The motors gave little until the layout, which had been designed for steam, was abandoned. The final sentence names this obstacle.
+@complete pc-hard-nostalgia | sociology | hard
+Surveys regularly find that people believe manners to have declined within their own lifetime. They have found this for as long as there have been surveys, and the complaint can be traced a good deal further back, into the letters of Roman gentlemen. If each generation were right, we should by now have descended to biting. A more economical hypothesis is available.
+= What declines with the years may be not other people's manners but our patience with them.
+- What declines with the years may be not our own manners but the honesty of the surveys. ~ The surveys agree with older sources, and their honesty is not in doubt.
+- What declined first may have been the manners of the Romans, from whom ours are derived. ~ This accepts the claim of decline that the passage makes fun of.
+- What each generation needs may be a stricter training in the manners of the generation before it. ~ This is a remedy for a decline that the author does not believe in.
+! The author has ridiculed the idea of a constant decline. A "more economical" hypothesis explains the constant complaint by something in those who complain.
+
+@summary ps-market-smell | economics | easy
+Supermarkets often place fresh bread near the entrance. The smell makes people feel hungry, and hungry people put more food in their baskets. They buy not only more bread but also more biscuits, cheese and sauces that they had not planned to buy. Shoppers who eat something before they leave home tend to spend less. A good shopping list helps, but a full stomach may help even more.
+= The smell of bread leads hungry shoppers to buy more than they planned, so it is wise to eat before shopping.
+- The smell of bread near the entrance is the main reason why most supermarkets earn more than small bakeries do. ~ Small bakeries are not mentioned.
+- Shoppers who make a good list before they leave home always spend less than those who eat a meal first. ~ The passage says that a full stomach may help even more.
+- Bread should be placed at the back of the shop so that people buy only the food that they really need. ~ The passage advises shoppers, not shops.
+! A good summary needs the cause (the smell and hunger), the effect (unplanned buying) and the advice (eat first). Only this option has all three without adding anything.
+@summary ps-ants | science | easy
+No ant is in charge of an ant hill. The queen lays eggs but gives no orders. Each worker follows a few simple rules, such as "follow a strong smell" or "pick up what is in the way". When thousands of ants follow these rules, paths are made, food is stored and the nest is kept clean. The hill seems to be the work of a clever planner, but there is no planner to be found.
+= An ant hill is kept in order not by a leader but by many ants that follow simple rules.
+- An ant hill is kept in order by the queen, who gives simple rules to thousands of ants. ~ The queen "gives no orders".
+- Ants are clever planners that store food and keep their nest clean in every season. ~ The passage says that no planner can be found.
+- Ants use their sense of smell to find their way along the paths outside the nest. ~ This is one detail and not the main idea.
+! The passage contrasts apparent planning with the absence of a leader and explains the order by simple rules. The summary must contain this contrast.
+@summary ps-letters | history | easy
+Before the telephone, families who lived far apart wrote letters. A letter took days or weeks to arrive, so people wrote about things that would still matter when it was read. They thought before they wrote, and the reader kept the letter and read it again. Messages today arrive in a second and are often forgotten in a minute. We hear from each other more often, but we may tell each other less.
+= Slow letters made people choose what was worth saying, while quick messages let us say more often but perhaps say less.
+- Slow letters were a problem for families, who are now much closer because they can send messages every minute. ~ The passage suggests that something has been lost.
+- People today have forgotten how to write letters and should be taught to do so while they are still at school. ~ No such proposal is made.
+- People in the past thought more carefully than people today about every part of their lives, including their families. ~ The claim is about writing letters, not about every part of life.
+! The passage compares slow letters, in which people thought before they wrote, with instant messages, and weighs what each gives. This option keeps both halves of the comparison and the careful "perhaps".
+@summary ps-playground | sociology | easy
+Some playgrounds now have ropes, logs and rocks and not only smooth plastic slides. Parents were worried at first. But children who play there learn to test a branch before they trust it and to stop when they feel unsafe. Serious injuries have not increased. A playground with no risk at all teaches a child nothing about risk, and the child may meet it first on a busy road.
+= Playgrounds with some risk can teach children to judge danger, without leading to more serious injuries.
+- Playgrounds with ropes and rocks are popular because children find plastic slides boring and too easy. ~ Boredom is not mentioned.
+- Playgrounds should be built far from busy roads so that children do not meet danger on their way there. ~ The road is an example of danger in later life.
+- Parents were right to worry, since a playground with some risk leads children to take risks on the road. ~ The passage argues the opposite.
+! The passage makes two points, that a little risk teaches judgment and that serious injuries did not rise. The summary must include both.
+@summary ps-forest-fire | environment | easy
+For many years, people put out every small fire in some forests as quickly as they could. It seemed the right thing to do. But dead leaves and branches then piled up on the ground. When a fire did start in a dry year, it had so much to burn that nobody could stop it. Some foresters now light small, careful fires in cool weather, so that there is less to burn in the summer.
+= Putting out every small fire can lead to much larger ones, so some foresters now use small fires to prevent them.
+- Putting out every small fire is still the best way of protecting a forest, although it is difficult in dry years. ~ The passage shows how this policy failed.
+- Large fires are usually started by foresters who light small ones in the summer without taking enough care. ~ The careful fires are lit in cool weather and are meant to prevent large ones.
+- Dead leaves and branches should be left on the ground, since they protect the soil when the weather is dry. ~ They are described as fuel.
+! The passage gives a policy (putting out every small fire), its unexpected result (fires that nobody could stop) and the new practice of lighting small, careful fires. This option covers all three steps.
+@summary ps-second-draft | literature | easy
+Many beginners believe that good writers get their sentences right the first time. When their own first page looks poor, they decide that they have no talent. If they could see the first pages of writers they admire, they would find crossed-out lines, weak jokes and wrong turns. The difference is not in the first page. It is that the experienced writer expects it to be bad and knows that it can be changed.
+= Good writers also write poor first pages, but they know that such pages can be improved.
+- Good writers cross out fewer lines than beginners, because they plan each page before they start. ~ The passage says that their first pages are full of corrections.
+- Beginners should show their first pages to writers they admire in order to find out if they have talent. ~ The passage imagines beginners seeing the writers' pages, not the reverse.
+- Beginners have as much talent as experienced writers and will succeed if they go on writing. ~ The passage makes no promise of success and does not compare talent.
+! The main point is that first pages are poor for everyone and that what differs is the writer's attitude to them. Only this option states both parts.
+
+@summary ps-second-opinion | psychology | medium
+When we ask a friend for advice about a decision, we usually describe the situation in a way that favours the answer we already want. The friend, who knows only what we have told her, naturally recommends it, and we go away feeling that an independent mind has confirmed our judgment. In fact we have consulted ourselves twice. A more useful request would be to ask what she would need to know before she could disagree with us.
+= Because we shape what our advisers hear, their agreement often only echoes our own view; it is better to ask what might make them disagree.
+- Because friends dislike giving offence, their advice is usually too kind to be useful; it is better to consult somebody who does not know us. ~ The friend's kindness is not the reason; she has been given a slanted account.
+- Because we seldom take the advice that we are given, asking friends for it is a waste of time unless they already share our judgment. ~ In the passage we gladly take the advice, since it is what we wanted to hear.
+- Because an independent mind can confirm our judgment, we should describe our situation to a friend before we take any important decision. ~ The confirmation is shown to be an illusion.
+! The summary needs the cause (our slanted description), the result (false confirmation) and the remedy (asking what would produce disagreement).
+@summary ps-heritage-food | history | medium
+Dishes that are defended as the ancient food of a nation often turn out to depend on ingredients that arrived from another continent only a few centuries ago. Italian cooking had no tomatoes and Indian cooking no chillies before the voyages to the Americas. It would be a mistake to conclude that these cuisines are not authentic. What is distinctive about them was never the list of ingredients but the manner in which newcomers were put to use.
+= National cuisines are often built on recent foreign ingredients, but their authenticity lies in how these were adopted and not in where they came from.
+- National cuisines are much less authentic than people suppose, since many of their most famous ingredients came from the Americas only a few centuries ago. ~ The passage calls this conclusion a mistake.
+- Italian and Indian cooking were much improved by the arrival of tomatoes and chillies, which gave them the character that they have today. ~ The passage does not judge whether they improved, and it finds their character in manner and not in ingredients.
+- Nations defend their food so strongly because they do not know that its ingredients were brought to them by foreign voyagers. ~ The reasons why people defend their food are not discussed.
+! The passage grants that the ingredients are recent and then relocates authenticity in the manner of using them. Both steps have to appear.
+@summary ps-fair-coin | science | medium
+After a run of bad results, a team often appoints a new coach, and the results often improve. The new coach is given the credit. But a team usually changes its coach when things have been unusually bad, and unusually bad runs tend to be followed by more ordinary ones, whoever is in charge. Teams that kept their coach through a similar run recovered at much the same rate. The new coach had arrived in time to be thanked for the weather.
+= Improvement after a change of coach is often just the return to normal that tends to follow an unusually bad run.
+- Improvement after a change of coach shows that teams respond well to new ideas when their results have been unusually bad. ~ Teams that kept their coach recovered equally well.
+- Teams should never change their coach during a season, since it is impossible to know whether the new one will be better. ~ The passage explains a pattern and lays down no rule.
+- Teams that keep their coach through a bad run recover more quickly than those that appoint a new one in a hurry. ~ They recovered "at much the same rate".
+! The central point is that credit goes to the coach for what would probably have happened in any case. The evidence is the similar recovery of teams that made no change.
+@summary ps-public-bench | politics | medium
+Cities that wish to discourage homeless people from sleeping in public rarely pass a law to that effect. They install benches with armrests in the middle and place decorative stones beneath bridges. Such measures attract little debate, because nobody has been forbidden anything. Yet a rule that is built into a bench is stricter than one that is written in a book: it cannot be questioned, and no officer can decide to overlook it.
+= By building rules into objects, cities control behaviour more strictly than laws would, while avoiding the debate that a law would provoke.
+- By installing uncomfortable benches, cities have managed to reduce the number of homeless people who sleep in their public places. ~ The passage does not report whether the measures work.
+- By refusing to pass laws about sleeping in public, cities have shown more sympathy for homeless people than is generally recognised. ~ The author sees strictness and not sympathy.
+- By relying on officers who may overlook a rule, cities make written laws less effective than decorative stones beneath bridges. ~ An officer's freedom to overlook a rule is mentioned as a merit that the bench lacks, not as a policy.
+! The author makes two linked points about rules built into objects: they escape debate, and they are harsher than written ones.
+@summary ps-quiet-expert | sociology | medium
+In group discussions, people tend to treat the most talkative member as the most knowledgeable. Studies in which groups had to solve problems with known answers show how weak the connection is: the first and most frequent speakers were hardly more often right than the others, but their answers were usually adopted. When groups were made to write down their views before anyone spoke, their results improved. The knowledge had been in the room all along.
+= Groups mistake talkativeness for knowledge, and do better when everyone's view is recorded before discussion begins.
+- Groups solve problems less well than individuals do, because the most talkative members are seldom those who know the answer. ~ Groups are not compared with individuals, and talkative members were about as often right as the others.
+- Groups contain more knowledge than their members believe, and need a confident speaker who can bring it out. ~ The confident speaker is the problem and not the remedy.
+- Groups that write down their views before speaking reach agreement sooner than those that begin with a discussion. ~ The results were better; nothing is said about speed.
+! The summary has to give the mistaken assumption, that the most talkative member knows most, and the procedure that corrected it, writing down views before anyone spoke. The other options distort the finding or the remedy.
+@summary ps-ruined-view | environment | medium
+Opponents of wind turbines often say that they spoil an unspoiled landscape. The hills in question are usually bare because the trees were felled for ships and the slopes were then grazed for centuries by sheep. This does not oblige anybody to like turbines. It does mean that the choice is not between nature and industry but between an old use of the land, which time has made picturesque, and a new one, which it has not.
+= The landscape that turbines are said to spoil was itself shaped by human use; the real choice is between an old use and a new one.
+- The landscape that turbines are said to spoil was destroyed long ago by shipbuilders and sheep, so that there is no reason to object to them. ~ The author says that nobody is obliged to like turbines.
+- The landscape that turbines are said to spoil would recover its natural state if the sheep were removed and trees were planted. ~ Restoring the hills is not discussed.
+- The landscape that turbines are said to spoil will come to seem picturesque with them, just as it did with sheep. ~ The author does not predict this; time has "not" done it for turbines.
+! The passage says that the bare hills are themselves the result of human use, and so corrects the terms of the debate about turbines without settling it. The right summary does the same, while the others add a verdict, a plan or a prediction.
+
+@summary ps-hard-rules | philosophy | hard
+It is often supposed that a rule which admits exceptions is a weak rule, and that a person of principle is one who recognises none. But a rule that is never set aside is one whose holder has declined to consider what it is for. The prohibition on lying protects trust; the man who tells the murderer where his friend is hidden has kept the prohibition and betrayed what it protected. To see that an exception is called for, one must take the rule more seriously than the rigorist does, not less.
+= Knowing when to make an exception shows a deeper grasp of a rule's purpose than rigid obedience to it.
+- Knowing when to make an exception is what separates a principled person from one who has no respect for rules. ~ The contrast in the passage is with the rigorist, who respects rules without considering their purpose.
+- Rules that protect something as valuable as trust should be set aside only when a person's life is in danger. ~ The example of the murderer is turned into a general test that the passage does not state.
+- Rules without exceptions are weaker than rules with them, because people are more likely to break them in practice. ~ The argument is about purpose and not about how often rules are broken.
+! The passage overturns the view that exceptions weaken a rule, and explains why: they require attention to what the rule is for. The option must contain this reversal and its reason.
+@summary ps-hard-museum-label | literature | hard
+The label beside a painting is meant to help us look, and in a sense it does. Observers in galleries report that visitors commonly spend longer over the label than over the picture, to which they return with a brief glance of confirmation. What they are confirming is that the picture matches the label. The information is accurate and often interesting. But it answers the question of what the work is before the work has had the chance to raise it, and a question that has been answered in advance is seldom asked.
+= By telling visitors in advance what a painting is, labels may keep them from looking at it with real curiosity.
+- By supplying information that is accurate and interesting, labels lead visitors to spend more time in front of each painting. ~ The extra time is spent on the label and not on the picture.
+- By confirming what visitors have already noticed, labels give them more confidence in their own judgment of a painting. ~ In the passage the picture confirms the label and not the visitor's own observation.
+- By concentrating on facts about a painting, labels fail to answer the questions that visitors would most like to ask. ~ The complaint is that they answer the question too early, not that they leave it unanswered.
+! The point is the order of events: the answer comes before the question and so prevents it. The other options keep the vocabulary of the passage but reverse or miss this point.
+@summary ps-hard-productivity | economics | hard
+Machines that save labour in the home were expected to give those who used them more leisure. The time spent on housework fell far less than had been predicted. When washing became easier, clothes were washed more often; when floors could be cleaned in minutes, a floor that was merely swept came to look dirty. The hours that the machine released were claimed by the standard that it raised. Something similar may await those who expect that faster means of writing messages will leave them with fewer to write.
+= Labour-saving devices often save less time than expected, because they raise the standards or the demands that people then have to meet.
+- Labour-saving devices often save less time than expected, because the people who buy them are slow to learn how to use them properly. ~ The cause given is rising standards and not lack of skill.
+- Labour-saving devices have made homes cleaner, though they have been less successful at making communication between people easier. ~ Writing has become faster; the prediction is that there will be more of it.
+- Labour-saving devices should be judged by the quality of the results that they give and not by the hours that they are able to save. ~ The passage explains why hours were not saved and proposes no new way of judging.
+! The passage gives a disappointed expectation, a cause (rising standards) and an extension to messages. The option covers the first two in a form general enough to include the third.
+@summary ps-hard-memory-state | politics | hard
+States that have done great wrongs are urged to remember them, and those that refuse are rightly suspected. But official remembrance has uses of its own. A government that apologises for the acts of its grandfathers speaks from a moral height that it has not had to climb, and may draw from the apology a certificate of its present good character. The test of such a ceremony is whether it makes any current practice harder to defend. Where it does not, the past has not been faced; it has been employed.
+= Official remembrance of past wrongs is worthwhile only if it brings present conduct into question; otherwise it serves to flatter the state.
+- Official remembrance of past wrongs should be avoided, since governments cannot sincerely apologise for what their grandfathers did. ~ States that refuse to remember are "rightly suspected".
+- Official remembrance of past wrongs is of value because it proves that the present government has a better character than earlier ones. ~ This is the misuse that the author describes.
+- Official remembrance of past wrongs succeeds when it is demanded by the public and not when it is arranged by the state itself. ~ The passage does not discuss who asks for the ceremony.
+! The author approves of remembrance, warns of its self-serving use and offers a test for telling them apart. Only this option contains the test.
+@summary ps-hard-simplicity | science | hard
+Scientists are said to prefer the simpler of two theories that fit the facts, and the preference is sometimes defended on the ground that nature is simple. There is little evidence for this and some against it. A better defence concerns ourselves. A theory with many adjustable parts can be made to agree with almost any observation, so that its agreement tells us little; a simple one takes a risk each time it is tested. We prefer it not because it is more likely to be true but because, if it is false, we shall sooner find out.
+= Simpler theories are preferable not because nature is simple but because their errors are more easily exposed.
+- Simpler theories are preferable because they agree with a greater number of observations than those that have many adjustable parts. ~ Theories with many adjustable parts can agree with almost anything.
+- Simpler theories are preferable because they have survived more tests and are therefore more likely to be true than complicated ones. ~ The author expressly denies that they are more likely to be true.
+- Simpler theories are preferable only when nature happens to be simple, and scientists should be ready to give them up when it is not. ~ The defence given does not depend on whether nature is simple.
+! The passage rejects one defence of simplicity and replaces it with another that is based on testing. A correct summary needs the rejection as well as the replacement.
+@summary ps-hard-belonging | sociology | hard
+The newcomer to a town learns its rules with an exactness that the native never needs. She knows which greeting is used on which occasion because she has had to find out; the native knows only that some greetings sound odd. Asked to explain the custom, he will often give a reason that is false, and she one that is true. Yet it is he who will be taken for the authority. We tend to confuse being at home in a practice with understanding it, although the first is very often what makes the second seem unnecessary.
+= Outsiders may understand a community's customs better than its members, whose ease with them is wrongly taken for understanding.
+- Outsiders may understand a community's customs better than its members, and are therefore usually accepted as authorities on them. ~ The native is the one who is "taken for the authority".
+- Outsiders learn a community's customs with great exactness, but they can never feel as much at home in them as its members do. ~ True or not, this omits the point about understanding and mistaken authority.
+- Outsiders are given false explanations of a community's customs, because its members do not wish to reveal the true ones. ~ The native's reasons are false because he has never had to think about them, not because he is hiding anything.
+! The passage distinguishes ease from understanding, assigns the first to the native and the second to the newcomer, and says that we confuse them. The option contains all these elements.
